@@ -5,9 +5,28 @@ const unique = z
   .array(text)
   .refine((a) => a.length === new Set(a).size, "Doublon");
 const minutes = z.int().nonnegative();
+const englishIngredient = z.strictObject({
+  name: text,
+  note: text.optional(),
+  group: text.optional(),
+  aliases: unique.optional(),
+  // A gousse of vanilla is a pod, a feuille of gelatine is a sheet.
+  unit: z.enum(["pod", "sheet"]).optional(),
+});
+const englishRecipe = z.strictObject({
+  slug,
+  title: text,
+  alt: text,
+  steps: z.array(text).min(1),
+  description: text.optional(),
+  timeNote: text.optional(),
+  scalingNote: text.optional(),
+  yieldUnit: text.optional(),
+});
 const ingredient = z
   .strictObject({
     name: text,
+    en: englishIngredient.optional(),
     quantity: z.number().positive().optional(),
     unit: z
       .enum([
@@ -44,6 +63,7 @@ const ingredient = z
 export const schema = z
   .strictObject({
     id: slug,
+    en: englishRecipe.optional(),
     slug,
     title: text,
     description: text.optional(),
@@ -96,5 +116,35 @@ export const schema = z
         if (!r.ingredients[Number(m[1])]?.quantity)
           error("Référence de quantité invalide " + m[0]);
   });
+// The site requires both languages. Unit tests can also exercise the base schema alone.
+export const bilingualSchema = schema.superRefine((r, ctx) => {
+  const error = (message: string) => ctx.addIssue({ code: "custom", message });
+  const en = r.en;
+  if (!en) return error("Traduction anglaise manquante");
+  for (const key of [
+    "description",
+    "timeNote",
+    "scalingNote",
+    "yieldUnit",
+  ] as const)
+    if (Boolean(r[key]) !== Boolean(en[key]))
+      error("Vérifier la traduction de " + key);
+  if (en.steps.length !== r.steps.length) error("Nombre d’étapes différent");
+  const placeholders = (step: string) =>
+    (step.match(/\{[^}]*\}/g) ?? []).sort().join(",");
+  en.steps.forEach((s, k) => {
+    if (placeholders(s) !== placeholders(r.steps[k] ?? ""))
+      error("Références différentes dans l’étape " + (k + 1));
+  });
+  for (const i of r.ingredients) {
+    if (!i.en || !!i.note !== !!i.en.note || !!i.group !== !!i.en.group)
+      error("Traduction incomplète pour " + i.name);
+    if (
+      (i.en?.unit === "pod" && i.unit !== "gousse") ||
+      (i.en?.unit === "sheet" && i.unit !== "feuille")
+    )
+      error("Unité anglaise incompatible pour " + i.name);
+  }
+});
 export type Recipe = z.infer<typeof schema>;
 export type Ingredient = Recipe["ingredients"][number];

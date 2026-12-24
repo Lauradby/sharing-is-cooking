@@ -30,35 +30,66 @@
       "aliases": [
         "patate",
         "patates"
-      ]
+      ],
+      "en": {
+        "name": "Potatoes",
+        "aliases": [
+          "potato"
+        ]
+      }
     },
     {
       "name": "Reblochon",
-      "quantity": 1
+      "quantity": 1,
+      "en": {
+        "name": "Reblochon cheese"
+      }
     },
     {
       "name": "Vin blanc",
       "quantity": 0.5,
-      "unit": "verre"
+      "unit": "verre",
+      "en": {
+        "name": "White wine"
+      }
     },
     {
       "name": "Lardons",
       "quantity": 200,
-      "unit": "g"
+      "unit": "g",
+      "en": {
+        "name": "Bacon lardons"
+      }
     },
     {
       "name": "Oignons",
-      "quantity": 2
+      "quantity": 2,
+      "en": {
+        "name": "Onions"
+      }
     },
     {
       "name": "Crème liquide",
-      "note": "facultatif"
+      "note": "facultatif",
+      "en": {
+        "name": "Pouring cream",
+        "note": "optional",
+        "aliases": [
+          "liquid cream"
+        ]
+      }
     },
     {
-      "name": "Sel et poivre"
+      "name": "Sel et poivre",
+      "en": {
+        "name": "Salt and pepper"
+      }
     },
     {
-      "name": "Noix de muscade"
+      "name": "Noix de muscade",
+      "en": {
+        "name": "Nutmeg"
+      }
     }
   ],
   "steps": [
@@ -68,5 +99,19 @@
     "Verse dans un plat à gratin. Ajoute sel, poivre, muscade, crème si tu veux et vin blanc. Coupe le reblochon en deux dans la largeur puis dans la longueur. Pose-le sur le plat, croûte vers le haut.",
     "Enfourne 20 à 25 min à 180 °C, puis passe sous le gril 2 à 5 min pour une croûte bien dorée et croustillante.",
     "Sers bien chaud avec une salade. Régale-toi !"
-  ]
+  ],
+  "en": {
+    "slug": "tartiflette",
+    "title": "Tartiflette",
+    "alt": "Golden melted Reblochon cheese on top of a tartiflette",
+    "timeNote": "Allow about 10 minutes in the pan with the vegetables, 20 to 25 minutes in the oven, then 2 to 5 minutes under the grill.",
+    "steps": [
+      "Fry the lardons in a pan over a medium heat.",
+      "Meanwhile, finely slice the onions. Peel the potatoes and cut them into 3 to 4 cm chunks.",
+      "Add the onions and potatoes to the lardons. Stir constantly over a medium heat for about 10 minutes to caramelise the onions and start cooking the potatoes.",
+      "Tip everything into a baking dish. Add salt, pepper, nutmeg, cream if you like, and the white wine. Cut the Reblochon in half across the width, then lengthways. Lay the pieces on top, rind side up.",
+      "Bake for 20 to 25 minutes at 180 °C, then put under the grill for 2 to 5 minutes for a golden, crispy crust.",
+      "Serve piping hot with a salad. Enjoy!"
+    ]
+  }
 }

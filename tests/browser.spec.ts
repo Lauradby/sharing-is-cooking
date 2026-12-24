@@ -147,6 +147,11 @@ test("accessibilité et responsive", async ({ page }) => {
     "on-mange-quoi/",
     "frigo/",
     "recettes/tartiflette/",
+    "en/",
+    "en/recipes/",
+    "en/what-to-cook/",
+    "en/fridge/",
+    "en/recipes/porcini-risotto/",
   ]) {
     await page.setViewportSize(original);
     await page.goto(url);

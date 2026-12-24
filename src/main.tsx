@@ -6,17 +6,21 @@ import "@fontsource/leckerli-one/latin.css";
 import "./styles.css";
 import "./responsive.css";
 import { App } from "./App";
-import { base, paths } from "./data";
+import { base, sites } from "./data";
 
-const path = location.pathname
+const route = location.pathname
   .slice(base.length)
   .replace(/(index\.html|\/)$/, "")
   .replace(/\/$/, "");
+const lang = route === "en" || route.startsWith("en/") ? "en" : "fr";
+const site = sites[lang];
+const path = site.pageByRoute.get(route) ?? "404";
 const root = document.getElementById("root")!;
-const app = <App path={path} />;
-if (root.firstElementChild) hydrateRoot(root, app);
+const app = <App path={path} lang={lang} />;
+if (root.firstElementChild && document.documentElement.lang === lang)
+  hydrateRoot(root, app);
 else {
-  document.title =
-    (paths[path] || "Page introuvable") + " · Sharing is Cooking";
+  document.documentElement.lang = lang;
+  document.title = (site.paths[path] || site.missing) + " · Sharing is Cooking";
   createRoot(root).render(app);
 }

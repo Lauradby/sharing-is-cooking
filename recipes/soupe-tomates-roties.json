@@ -24,35 +24,69 @@
   "ingredients": [
     {
       "name": "Tomates",
-      "quantity": 4
+      "quantity": 4,
+      "en": {
+        "name": "Tomatoes"
+      }
     },
     {
       "name": "Poivron rouge",
-      "quantity": 1
+      "quantity": 1,
+      "en": {
+        "name": "Red pepper",
+        "aliases": [
+          "red bell pepper"
+        ]
+      }
     },
     {
       "name": "Oignon",
-      "quantity": 1
+      "quantity": 1,
+      "en": {
+        "name": "Onion"
+      }
     },
     {
       "name": "Ail",
       "quantity": 1,
-      "note": "unité non précisée"
+      "note": "unité non précisée",
+      "en": {
+        "name": "Garlic",
+        "note": "unit not specified"
+      }
     },
     {
-      "name": "Crème fraîche"
+      "name": "Crème fraîche",
+      "en": {
+        "name": "Crème fraîche"
+      }
     },
     {
-      "name": "Huile d’olive"
+      "name": "Huile d’olive",
+      "en": {
+        "name": "Olive oil"
+      }
     },
     {
-      "name": "Herbes"
+      "name": "Herbes",
+      "en": {
+        "name": "Herbs"
+      }
     },
     {
-      "name": "Sel et poivre"
+      "name": "Sel et poivre",
+      "en": {
+        "name": "Salt and pepper"
+      }
     },
     {
-      "name": "Bouillon de légumes"
+      "name": "Bouillon de légumes",
+      "en": {
+        "name": "Vegetable stock",
+        "aliases": [
+          "vegetable broth"
+        ]
+      }
     }
   ],
   "steps": [
@@ -62,5 +96,19 @@
     "Enfourne au moins 30 min, jusqu’à ce que les légumes soient bien rôtis.",
     "Passe le tout au blender avec un peu de crème fraîche.",
     "Un grilled cheese va à merveille avec cette soupe. Bon appétit !"
-  ]
+  ],
+  "en": {
+    "slug": "roasted-tomato-soup",
+    "title": "Roasted tomato soup",
+    "alt": "Orange-red soup with a swirl of cream and a few basil leaves",
+    "timeNote": "Roast for at least 30 minutes.",
+    "steps": [
+      "Preheat the oven to 200 °C.",
+      "Cut all the vegetables into chunks.",
+      "Toss with olive oil, herbs, salt and pepper.",
+      "Roast for at least 30 minutes, until the vegetables are nicely browned.",
+      "Blend everything with a little crème fraîche.",
+      "A grilled cheese sandwich goes beautifully with this soup. Enjoy!"
+    ]
+  }
 }

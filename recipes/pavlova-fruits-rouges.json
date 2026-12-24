@@ -24,30 +24,59 @@
   "ingredients": [
     {
       "name": "Meringues",
-      "note": "maison ou achetées"
+      "note": "maison ou achetées",
+      "en": {
+        "name": "Meringues",
+        "note": "homemade or shop-bought"
+      }
     },
     {
-      "name": "Crème à fouetter"
+      "name": "Crème à fouetter",
+      "en": {
+        "name": "Whipping cream"
+      }
     },
     {
       "name": "Sucre glace",
-      "note": "un peu"
+      "note": "un peu",
+      "en": {
+        "name": "Icing sugar",
+        "note": "a little",
+        "aliases": [
+          "powdered sugar",
+          "confectioners’ sugar"
+        ]
+      }
     },
     {
-      "name": "Fruits rouges frais"
+      "name": "Fruits rouges frais",
+      "en": {
+        "name": "Fresh mixed berries"
+      }
     },
     {
-      "name": "Feuilles de menthe"
+      "name": "Feuilles de menthe",
+      "en": {
+        "name": "Mint leaves"
+      }
     },
     {
       "name": "Fruits rouges surgelés",
-      "group": "Coulis"
+      "group": "Coulis",
+      "en": {
+        "name": "Frozen mixed berries",
+        "group": "Berry coulis"
+      }
     },
     {
       "name": "Sucre",
       "quantity": 2,
       "unit": "c. à soupe",
-      "group": "Coulis"
+      "group": "Coulis",
+      "en": {
+        "name": "Sugar",
+        "group": "Berry coulis"
+      }
     }
   ],
   "steps": [
@@ -55,5 +84,17 @@
     "Monte la crème avec un peu de sucre glace puis étale-la sur les meringues.",
     "Pour le coulis, fais cuire les fruits surgelés avec le sucre pendant 10 min. Mixe, passe au tamis et verse sur la crème fouettée.",
     "Ajoute les fruits frais, quelques feuilles de menthe pour décorer et régale-toi !"
-  ]
+  ],
+  "en": {
+    "slug": "mixed-berry-pavlova",
+    "title": "Mixed berry pavlova",
+    "alt": "Pavlova topped with raspberries, blackberries, blueberries and mint leaves",
+    "timeNote": "The cooking time is for the coulis only, using ready-made meringues.",
+    "steps": [
+      "Arrange the meringues in the bottom of the dish. Homemade or shop-bought, depending on how much time you’ve got!",
+      "Whip the cream with a little icing sugar, then spread it over the meringues.",
+      "For the coulis, cook the frozen berries with the sugar for 10 minutes. Blend, pass through a sieve and pour over the whipped cream.",
+      "Top with the fresh berries, add a few mint leaves and enjoy!"
+    ]
+  }
 }

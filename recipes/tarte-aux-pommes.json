@@ -27,33 +27,59 @@
   "ingredients": [
     {
       "name": "Petites pommes",
-      "quantity": 15
+      "quantity": 15,
+      "en": {
+        "name": "Small apples"
+      }
     },
     {
-      "name": "Cannelle"
+      "name": "Cannelle",
+      "en": {
+        "name": "Cinnamon"
+      }
     },
     {
       "name": "Farine",
       "quantity": 200,
       "unit": "g",
-      "group": "Pâte à tarte"
+      "group": "Pâte à tarte",
+      "en": {
+        "name": "Flour",
+        "group": "Pastry"
+      }
     },
     {
       "name": "Beurre",
       "quantity": 100,
       "unit": "g",
-      "group": "Pâte à tarte"
+      "group": "Pâte à tarte",
+      "en": {
+        "name": "Butter",
+        "group": "Pastry"
+      }
     },
     {
       "name": "Sucre glace",
       "quantity": 80,
       "unit": "g",
-      "group": "Pâte à tarte"
+      "group": "Pâte à tarte",
+      "en": {
+        "name": "Icing sugar",
+        "group": "Pastry",
+        "aliases": [
+          "powdered sugar",
+          "confectioners’ sugar"
+        ]
+      }
     },
     {
       "name": "Œuf",
       "quantity": 1,
-      "group": "Pâte à tarte"
+      "group": "Pâte à tarte",
+      "en": {
+        "name": "Egg",
+        "group": "Pastry"
+      }
     }
   ],
   "steps": [
@@ -62,5 +88,19 @@
     "Coupe les autres pommes en fines lamelles.",
     "Étale la pâte dans le moule, pique-la, étale la compote puis dispose les lamelles de pommes par-dessus.",
     "Enfourne 25 min à 180 °C et régale-toi !"
-  ]
+  ],
+  "en": {
+    "slug": "apple-tart",
+    "title": "Apple tart",
+    "alt": "An apple tart topped with thin slices of apple arranged in a rosette",
+    "timeNote": "Allow at least 30 minutes for the apple compote, 30 minutes to chill the pastry and 25 minutes to bake the tart.",
+    "scalingNote": "The number of apples and how they’re divided between the compote and topping are for one whole tart.",
+    "steps": [
+      "For the compote, cut 7 or 8 apples into small pieces. Cook over a low heat with a little cinnamon for at least 30 minutes, until they’re easy to mash.",
+      "Meanwhile, mix the butter and icing sugar until smooth. Add the egg, then the flour. Bring the dough together and chill for 30 minutes.",
+      "Cut the remaining apples into thin slices.",
+      "Line the tin with the pastry, prick the base, spread the compote over it and arrange the apple slices on top.",
+      "Bake for 25 minutes at 180 °C and enjoy!"
+    ]
+  }
 }

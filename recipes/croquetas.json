@@ -25,42 +25,75 @@
     {
       "name": "Lait",
       "quantity": 500,
-      "unit": "ml"
+      "unit": "ml",
+      "en": {
+        "name": "Milk"
+      }
     },
     {
       "name": "Farine",
       "quantity": 110,
-      "unit": "g"
+      "unit": "g",
+      "en": {
+        "name": "Flour"
+      }
     },
     {
       "name": "Beurre",
       "quantity": 110,
-      "unit": "g"
+      "unit": "g",
+      "en": {
+        "name": "Butter"
+      }
     },
     {
-      "name": "Champignons"
+      "name": "Champignons",
+      "en": {
+        "name": "Mushrooms"
+      }
     },
     {
-      "name": "Jambon serrano"
+      "name": "Jambon serrano",
+      "en": {
+        "name": "Serrano ham"
+      }
     },
     {
-      "name": "Chapelure"
+      "name": "Chapelure",
+      "en": {
+        "name": "Breadcrumbs"
+      }
     },
     {
       "name": "Œufs",
-      "quantity": 3
+      "quantity": 3,
+      "en": {
+        "name": "Eggs"
+      }
     },
     {
-      "name": "Sel et poivre"
+      "name": "Sel et poivre",
+      "en": {
+        "name": "Salt and pepper"
+      }
     },
     {
-      "name": "Muscade"
+      "name": "Muscade",
+      "en": {
+        "name": "Nutmeg"
+      }
     },
     {
-      "name": "Piment d’Espelette"
+      "name": "Piment d’Espelette",
+      "en": {
+        "name": "Espelette pepper"
+      }
     },
     {
-      "name": "Huile de friture"
+      "name": "Huile de friture",
+      "en": {
+        "name": "Oil for frying"
+      }
     }
   ],
   "steps": [
@@ -72,5 +105,21 @@
     "Forme les croquetas, passe-les dans les œufs puis dans la chapelure.",
     "Chauffe l’huile. Quand de petites bulles se forment autour d’une baguette en bois, fais frire les croquetas environ 4 à 5 min.",
     "Égoutte et sers avec une salade. Bon appétit !"
-  ]
+  ],
+  "en": {
+    "slug": "serrano-ham-croquetas",
+    "title": "Serrano ham croquetas",
+    "alt": "Breaded Spanish croquetas with ham and mushrooms",
+    "timeNote": "Chill overnight in the fridge or for 1 to 2 hours in the freezer.",
+    "steps": [
+      "Chop the ham and mushrooms into small pieces and sauté them in a frying pan.",
+      "For the béchamel, melt the butter. Take the pan off the heat, stir in the flour and mix well. Put it back over a low heat and gradually stir in the milk.",
+      "Season with salt, pepper, nutmeg and Espelette pepper.",
+      "Stir in the ham and mushrooms. Spread the mixture in a large dish, cover with cling film and chill overnight in the fridge or for 1 to 2 hours in the freezer. It needs to be firm enough to shape.",
+      "Put the beaten eggs on one plate and the breadcrumbs on another.",
+      "Shape the croquetas, dip them in the eggs and coat them in breadcrumbs.",
+      "Heat the oil. When little bubbles form around a wooden chopstick, fry the croquetas for about 4 to 5 minutes.",
+      "Drain and serve with a salad. Enjoy!"
+    ]
+  }
 }

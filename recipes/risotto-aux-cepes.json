@@ -26,56 +26,100 @@
       "name": "Champignons",
       "quantity": 150,
       "unit": "g",
-      "note": "« walnut mushrooms » dans la recette originale"
+      "note": "« walnut mushrooms » dans la recette originale",
+      "en": {
+        "name": "Mushrooms",
+        "note": "“walnut mushrooms” in the original recipe"
+      }
     },
     {
       "name": "Cèpes séchés",
       "quantity": 25,
-      "unit": "g"
+      "unit": "g",
+      "en": {
+        "name": "Dried porcini mushrooms",
+        "aliases": [
+          "porcini"
+        ]
+      }
     },
     {
       "name": "Bouillon de légumes",
       "quantity": 1,
-      "unit": "cube"
+      "unit": "cube",
+      "en": {
+        "name": "Vegetable stock",
+        "aliases": [
+          "vegetable broth"
+        ]
+      }
     },
     {
       "name": "Ail",
       "quantity": 2,
-      "unit": "gousse"
+      "unit": "gousse",
+      "en": {
+        "name": "Garlic"
+      }
     },
     {
       "name": "Oignon",
       "quantity": 1,
-      "note": "moyen"
+      "note": "moyen",
+      "en": {
+        "name": "Onion",
+        "note": "medium"
+      }
     },
     {
       "name": "Riz à risotto",
       "quantity": 180,
-      "unit": "g"
+      "unit": "g",
+      "en": {
+        "name": "Risotto rice"
+      }
     },
     {
       "name": "Vin blanc",
       "quantity": 90,
-      "unit": "ml"
+      "unit": "ml",
+      "en": {
+        "name": "White wine"
+      }
     },
     {
-      "name": "Persil frais"
+      "name": "Persil frais",
+      "en": {
+        "name": "Fresh parsley"
+      }
     },
     {
       "name": "Parmesan",
       "quantity": 30,
-      "unit": "g"
+      "unit": "g",
+      "en": {
+        "name": "Parmesan"
+      }
     },
     {
       "name": "Eau",
       "quantity": 500,
-      "unit": "ml"
+      "unit": "ml",
+      "en": {
+        "name": "Water"
+      }
     },
     {
-      "name": "Huile d’olive"
+      "name": "Huile d’olive",
+      "en": {
+        "name": "Olive oil"
+      }
     },
     {
-      "name": "Sel et poivre"
+      "name": "Sel et poivre",
+      "en": {
+        "name": "Salt and pepper"
+      }
     }
   ],
   "steps": [
@@ -89,5 +133,23 @@
     "À feu moyen, ajoute régulièrement du bouillon au riz.",
     "Quand le riz est cuit, sale, poivre, ajoute du persil et la moitié du parmesan. Mélange et dresse.",
     "Râpe du parmesan sur le risotto et parsème de persil frais."
-  ]
+  ],
+  "en": {
+    "slug": "porcini-risotto",
+    "title": "Porcini mushroom risotto",
+    "alt": "Mushroom risotto with Parmesan and parsley",
+    "timeNote": "Allow 20 minutes to soak the porcini.",
+    "steps": [
+      "Bring {9} of water to the boil.",
+      "Pour the boiling water over the dried porcini and leave to soak for 20 minutes.",
+      "Meanwhile, finely slice the onion and mushrooms and crush the garlic.",
+      "Soften the onion and garlic in a frying pan with a little olive oil.",
+      "Drain the porcini, keeping the soaking water. Dissolve the vegetable stock cube in it. That’s your risotto stock!",
+      "Add the mushrooms and porcini to the pan and cook over a medium-high heat until tender.",
+      "Stir in the rice. After 1 minute, pour in the wine, turn down the heat and simmer for 2 minutes.",
+      "Cook over a medium heat, adding the stock a little at a time.",
+      "Once the rice is cooked, season with salt and pepper. Add some parsley and half the Parmesan, stir and plate up.",
+      "Grate Parmesan over the risotto and sprinkle with fresh parsley."
+    ]
+  }
 }

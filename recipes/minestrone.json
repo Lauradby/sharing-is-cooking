@@ -24,42 +24,83 @@
   "ingredients": [
     {
       "name": "Tomates",
-      "note": "fraîches ou en boîte"
+      "note": "fraîches ou en boîte",
+      "en": {
+        "name": "Tomatoes",
+        "note": "fresh or tinned"
+      }
     },
     {
-      "name": "Carottes"
+      "name": "Carottes",
+      "en": {
+        "name": "Carrots"
+      }
     },
     {
-      "name": "Céleri"
+      "name": "Céleri",
+      "en": {
+        "name": "Celery"
+      }
     },
     {
-      "name": "Oignons"
+      "name": "Oignons",
+      "en": {
+        "name": "Onions"
+      }
     },
     {
-      "name": "Ail"
+      "name": "Ail",
+      "en": {
+        "name": "Garlic"
+      }
     },
     {
-      "name": "Haricots blancs"
+      "name": "Haricots blancs",
+      "en": {
+        "name": "White beans"
+      }
     },
     {
-      "name": "Pesto ou feuilles de basilic"
+      "name": "Pesto ou feuilles de basilic",
+      "en": {
+        "name": "Pesto or basil leaves"
+      }
     },
     {
-      "name": "Parmesan"
+      "name": "Parmesan",
+      "en": {
+        "name": "Parmesan"
+      }
     },
     {
-      "name": "Huile d’olive"
+      "name": "Huile d’olive",
+      "en": {
+        "name": "Olive oil"
+      }
     },
     {
-      "name": "Eau"
+      "name": "Eau",
+      "en": {
+        "name": "Water"
+      }
     },
     {
-      "name": "Sel et poivre"
+      "name": "Sel et poivre",
+      "en": {
+        "name": "Salt and pepper"
+      }
     },
     {
       "name": "Laurier",
       "quantity": 2,
-      "unit": "feuille"
+      "unit": "feuille",
+      "en": {
+        "name": "Bay",
+        "aliases": [
+          "bay leaf",
+          "bay leaves"
+        ]
+      }
     }
   ],
   "steps": [
@@ -68,5 +109,18 @@
     "Une fois les légumes cuits, ajoute les haricots blancs et le pesto ou les feuilles de basilic.",
     "Assaisonne à ton goût.",
     "Sers bien chaud avec un peu de parmesan !"
-  ]
+  ],
+  "en": {
+    "slug": "white-bean-minestrone",
+    "title": "White bean minestrone",
+    "alt": "Vegetable minestrone with white beans",
+    "timeNote": "Allow about 7 minutes to soften the vegetables, then 20 minutes to cook with the lid on.",
+    "steps": [
+      "Finely slice the carrots, celery, onions and garlic. Sauté in a generous amount of olive oil for about 7 minutes.",
+      "Add the tomatoes, a little water and the bay leaves. Cover and cook over a medium heat for 20 minutes.",
+      "Once the vegetables are cooked, add the white beans and the pesto or basil leaves.",
+      "Season to taste.",
+      "Serve piping hot with a little Parmesan!"
+    ]
+  }
 }

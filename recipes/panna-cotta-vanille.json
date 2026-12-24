@@ -23,40 +23,73 @@
     {
       "name": "Gélatine",
       "quantity": 3.5,
-      "unit": "feuille"
+      "unit": "feuille",
+      "en": {
+        "name": "Gelatine",
+        "aliases": [
+          "gelatin"
+        ],
+        "unit": "sheet"
+      }
     },
     {
       "name": "Lait",
       "quantity": 190,
-      "unit": "ml"
+      "unit": "ml",
+      "en": {
+        "name": "Milk"
+      }
     },
     {
       "name": "Crème double",
       "quantity": 500,
-      "unit": "ml"
+      "unit": "ml",
+      "en": {
+        "name": "Double cream"
+      }
     },
     {
       "name": "Sucre",
       "quantity": 75,
       "unit": "g",
-      "note": "et un peu pour les fraises"
+      "note": "et un peu pour les fraises",
+      "en": {
+        "name": "Sugar",
+        "note": "plus a little for the strawberries"
+      }
     },
     {
       "name": "Vanille",
       "quantity": 1,
       "unit": "gousse",
-      "note": "ou extrait de vanille"
+      "note": "ou extrait de vanille",
+      "en": {
+        "name": "Vanilla",
+        "note": "or vanilla extract",
+        "unit": "pod"
+      }
     },
     {
-      "name": "Fraises fraîches"
+      "name": "Fraises fraîches",
+      "en": {
+        "name": "Fresh strawberries"
+      }
     },
     {
       "name": "Fruits au choix",
-      "note": "pour décorer"
+      "note": "pour décorer",
+      "en": {
+        "name": "Fruit of your choice",
+        "note": "to decorate"
+      }
     },
     {
       "name": "Eau froide",
-      "note": "pour la gélatine"
+      "note": "pour la gélatine",
+      "en": {
+        "name": "Cold water",
+        "note": "for the gelatine"
+      }
     }
   ],
   "steps": [
@@ -66,5 +99,19 @@
     "Répartis la préparation dans des verres ou des verrines. Laisse au réfrigérateur au moins 3 h.",
     "Au moment de servir, mixe les fraises avec un peu de sucre et verse sur la panna cotta.",
     "Décore avec les fruits de ton choix. Régale-toi !"
-  ]
+  ],
+  "en": {
+    "slug": "vanilla-panna-cotta-strawberries",
+    "title": "Vanilla panna cotta & strawberries",
+    "alt": "A glass of panna cotta topped with strawberry coulis and blueberries",
+    "timeNote": "Chill in the fridge for at least 3 hours.",
+    "steps": [
+      "Soak the gelatine sheets in a bowl of cold water for 6 minutes.",
+      "Put the milk, cream, sugar and vanilla in a saucepan. Bring to a simmer, then take off the heat.",
+      "Squeeze the water out of the gelatine, add it to the pan and stir.",
+      "Divide the mixture between glasses and refrigerate for at least 3 hours.",
+      "Just before serving, blend the strawberries with a little sugar and pour over the panna cotta.",
+      "Top with your favourite fruit and enjoy!"
+    ]
+  }
 }

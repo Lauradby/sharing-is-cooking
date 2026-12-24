@@ -23,91 +23,163 @@
   "scalingNote": "Seule la sauce des nouilles est donnée pour une personne. Les autres quantités restent celles de la publication.",
   "ingredients": [
     {
-      "name": "Nouilles udon"
+      "name": "Nouilles udon",
+      "en": {
+        "name": "Udon noodles"
+      }
     },
     {
-      "name": "Porc haché"
+      "name": "Porc haché",
+      "en": {
+        "name": "Minced pork",
+        "aliases": [
+          "ground pork"
+        ]
+      }
     },
     {
-      "name": "Jaune d’œuf"
+      "name": "Jaune d’œuf",
+      "en": {
+        "name": "Egg yolk"
+      }
     },
     {
-      "name": "Oignons nouveaux"
+      "name": "Oignons nouveaux",
+      "en": {
+        "name": "Spring onions",
+        "aliases": [
+          "scallions",
+          "green onions"
+        ]
+      }
     },
     {
-      "name": "Feuilles de nori"
+      "name": "Feuilles de nori",
+      "en": {
+        "name": "Nori sheets"
+      }
     },
     {
-      "name": "Parmesan"
+      "name": "Parmesan",
+      "en": {
+        "name": "Parmesan"
+      }
     },
     {
-      "name": "Épices"
+      "name": "Épices",
+      "en": {
+        "name": "Spices"
+      }
     },
     {
       "name": "Sauce soja",
       "quantity": 1,
       "unit": "c. à soupe",
-      "group": "Sauce du porc"
+      "group": "Sauce du porc",
+      "en": {
+        "name": "Soy sauce",
+        "group": "Pork sauce"
+      }
     },
     {
       "name": "Saké",
       "quantity": 1,
       "unit": "c. à soupe",
-      "group": "Sauce du porc"
+      "group": "Sauce du porc",
+      "en": {
+        "name": "Sake",
+        "group": "Pork sauce"
+      }
     },
     {
       "name": "Mirin",
       "quantity": 1,
       "unit": "c. à soupe",
-      "group": "Sauce du porc"
+      "group": "Sauce du porc",
+      "en": {
+        "name": "Mirin",
+        "group": "Pork sauce"
+      }
     },
     {
       "name": "Vinaigre de riz",
       "quantity": 1,
       "unit": "c. à café",
-      "group": "Sauce du porc"
+      "group": "Sauce du porc",
+      "en": {
+        "name": "Rice vinegar",
+        "group": "Pork sauce"
+      }
     },
     {
       "name": "Sucre",
       "quantity": 1,
       "unit": "c. à café",
-      "group": "Sauce du porc"
+      "group": "Sauce du porc",
+      "en": {
+        "name": "Sugar",
+        "group": "Pork sauce"
+      }
     },
     {
       "name": "Gingembre",
       "quantity": 10,
       "unit": "g",
-      "group": "Sauce du porc"
+      "group": "Sauce du porc",
+      "en": {
+        "name": "Ginger",
+        "group": "Pork sauce"
+      }
     },
     {
       "name": "Sauce soja",
       "quantity": 1,
       "unit": "c. à soupe",
-      "group": "Sauce des nouilles pour une portion"
+      "group": "Sauce des nouilles pour une portion",
+      "en": {
+        "name": "Soy sauce",
+        "group": "Noodle sauce for one serving"
+      }
     },
     {
       "name": "Sauce d’huître",
       "quantity": 1,
       "unit": "c. à soupe",
-      "group": "Sauce des nouilles pour une portion"
+      "group": "Sauce des nouilles pour une portion",
+      "en": {
+        "name": "Oyster sauce",
+        "group": "Noodle sauce for one serving"
+      }
     },
     {
       "name": "Huile de sésame",
       "quantity": 1,
       "unit": "c. à soupe",
-      "group": "Sauce des nouilles pour une portion"
+      "group": "Sauce des nouilles pour une portion",
+      "en": {
+        "name": "Sesame oil",
+        "group": "Noodle sauce for one serving"
+      }
     },
     {
       "name": "Vinaigre de riz",
       "quantity": 1,
       "unit": "c. à soupe",
-      "group": "Sauce des nouilles pour une portion"
+      "group": "Sauce des nouilles pour une portion",
+      "en": {
+        "name": "Rice vinegar",
+        "group": "Noodle sauce for one serving"
+      }
     },
     {
       "name": "Ail",
       "quantity": 1,
       "unit": "gousse",
-      "group": "Sauce des nouilles pour une portion"
+      "group": "Sauce des nouilles pour une portion",
+      "en": {
+        "name": "Garlic",
+        "group": "Noodle sauce for one serving"
+      }
     }
   ],
   "steps": [
@@ -118,5 +190,20 @@
     "Ajoute les nouilles puis toutes les garnitures.",
     "Prends une photo pour Instagram !",
     "Mélange le tout et régale-toi."
-  ]
+  ],
+  "en": {
+    "slug": "pork-abura-soba",
+    "title": "Pork abura soba",
+    "alt": "A bowl of udon noodles with minced pork, egg yolk and spring onions",
+    "scalingNote": "Only the noodle sauce is measured for one serving. The other quantities are as given in the original post.",
+    "steps": [
+      "Make the two sauces by mixing the ingredients for each in a separate bowl.",
+      "Cook the pork in a frying pan, then add the pork sauce.",
+      "Cook your favourite noodles.",
+      "Pour the noodle sauce into the bottom of your bowl.",
+      "Add the noodles, then all the toppings.",
+      "Take a photo for Instagram!",
+      "Give it all a good mix and enjoy!"
+    ]
+  }
 }

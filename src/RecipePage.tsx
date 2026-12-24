@@ -10,9 +10,10 @@ import {
   X,
 } from "lucide-react";
 import type { Recipe } from "./schema";
-import { link, recipePath } from "./data";
+import { useSite, recipePath } from "./data";
+import { yieldText } from "./locale";
 import { Counter, Insta, Photo, cookText } from "./shared";
-import { byPerson, amount, stepsFor, format, shopping } from "./kitchen";
+import { byPerson, amount, stepsFor, formatNumber, shopping } from "./kitchen";
 import { preferred, save } from "./storage";
 
 function Cooking({
@@ -24,6 +25,7 @@ function Cooking({
   steps: string[];
   close: () => void;
 }) {
+  const { t } = useSite();
   const ref = useRef<HTMLDialogElement>(null);
   const [index, go] = useState(0),
     [awake, report] = useState(false);
@@ -59,11 +61,15 @@ function Cooking({
     };
   }, []);
   return (
-    <dialog ref={ref} aria-label="Mode cuisine" onCancel={close}>
+    <dialog
+      ref={ref}
+      aria-label={t("Mode cuisine", "Cooking mode")}
+      onCancel={close}
+    >
       <div className="dialog-top">
         <b>{title}</b>
         <button
-          aria-label="Quitter le mode cuisine"
+          aria-label={t("Quitter le mode cuisine", "Exit cooking mode")}
           className="icon"
           onClick={close}
         >
@@ -72,19 +78,22 @@ function Cooking({
       </div>
       <div aria-live="polite">
         <h2>
-          Étape {index + 1} sur {steps.length}
+          {t("Étape", "Step")} {index + 1} {t("sur", "of")} {steps.length}
         </h2>
         <p>{steps[index]}</p>
       </div>
       <div className="dialog-foot">
         <span className="note">
           {awake
-            ? "Écran maintenu allumé"
-            : "La mise en veille reste possible."}
+            ? t("Écran maintenu allumé", "Screen stays on")
+            : t(
+                "La mise en veille reste possible.",
+                "Your screen may go to sleep.",
+              )}
         </span>
         <div className="actions">
           <button
-            aria-label="Étape précédente"
+            aria-label={t("Étape précédente", "Previous step")}
             className="action"
             disabled={!index}
             onClick={() => go(index - 1)}
@@ -93,11 +102,11 @@ function Cooking({
           </button>
           {index === steps.length - 1 ? (
             <button className="primary" onClick={close}>
-              Terminer <Check />
+              {t("Terminer", "Finish")} <Check />
             </button>
           ) : (
             <button className="primary" onClick={() => go(index + 1)}>
-              Suivant <ArrowRight />
+              {t("Suivant", "Next")} <ArrowRight />
             </button>
           )}
         </div>
@@ -122,10 +131,10 @@ function Ingredients({
   const scalable =
     !r.locked &&
     r.ingredients.some((i) => i.quantity != null && i.scaling !== "fixed");
-  const unit = r.yieldUnit || "personne";
+  const { t, lang } = useSite();
   return (
     <section className="ingredients">
-      <h2>Ingrédients</h2>
+      <h2>{t("Ingrédients", "Ingredients")}</h2>
       {scalable && (
         <Counter
           value={n}
@@ -134,8 +143,11 @@ function Ingredients({
           step={r.servings ? 1 : 0.5}
           label={
             r.servings
-              ? n + " " + unit + (n > 1 ? "s" : "")
-              : "× " + format(n) + " la recette"
+              ? yieldText(n, lang, r.yieldUnit)
+              : t(
+                  "× " + formatNumber(n, lang) + " la recette",
+                  formatNumber(n, lang) + " × recipe",
+                )
           }
           change={change}
         />
@@ -143,15 +155,18 @@ function Ingredients({
       {!r.servings && !r.locked && (
         <p className="note">
           {scalable
-            ? "Portions non précisées. Seules les quantités indiquées sont multipliées."
-            : "Quantités et portions à ton goût. La publication ne donne pas de mesures."}
+            ? t(
+                "Portions non précisées. Seules les quantités indiquées sont multipliées.",
+                "No serving size was given. Only the listed quantities change.",
+              )
+            : t(
+                "Quantités et portions à ton goût. La publication ne donne pas de mesures.",
+                "Use as much as you like. The original post doesn’t specify quantities or servings.",
+              )}
         </p>
       )}
       {!scalable && !!r.servings && (
-        <p>
-          {r.servings} {unit}
-          {r.servings > 1 ? "s" : ""}
-        </p>
+        <p>{yieldText(r.servings, lang, r.yieldUnit)}</p>
       )}
       {r.scalingNote && <p className="note">{r.scalingNote}</p>}
       <ul>
@@ -173,7 +188,9 @@ function Ingredients({
                 }
               />
               <span>
-                {i.quantity != null && <strong>{amount(i, ratio)} · </strong>}
+                {i.quantity != null && (
+                  <strong>{amount(i, ratio, lang)} · </strong>
+                )}
                 {i.name}
                 {i.note && <small> ({i.note})</small>}
               </span>
@@ -183,26 +200,30 @@ function Ingredients({
       </ul>
       <button className="action" onClick={copy}>
         <Copy size={18} />
-        Copier la liste de courses
+        {t("Copier la liste de courses", "Copy shopping list")}
       </button>
       {!!checked.length && (
         <button className="textlink" onClick={() => mark([])}>
-          Tout décocher
+          {t("Tout décocher", "Uncheck all")}
         </button>
       )}
     </section>
   );
 }
 export function RecipePage({ r }: { r: Recipe }) {
+  const { t, link, paths, label, lang } = useSite();
   const [n, setN] = useState(r.servings || 1),
     [cooking, setCooking] = useState(false),
     [message, notify] = useState(""),
     [manual, fallback] = useState("");
+  const countKey = byPerson(r)
+    ? t("personnes", "people")
+    : t("quantite", "quantity");
   const ratio = n / (r.servings || 1);
-  const steps = stepsFor(r, ratio);
+  const steps = stepsFor(r, ratio, lang);
   useEffect(() => {
     const params = new URLSearchParams(location.search);
-    const count = Number(params.get(byPerson(r) ? "personnes" : "quantite"));
+    const count = Number(params.get(countKey));
     if (
       !r.locked &&
       count > 0 &&
@@ -211,18 +232,14 @@ export function RecipePage({ r }: { r: Recipe }) {
     )
       setN(count);
     else if (byPerson(r) && preferred()) setN(preferred());
-  }, [r]);
+  }, [r, countKey]);
   function change(v: number) {
     setN(v);
     if (byPerson(r)) save("people", v);
     history.replaceState(
       null,
       "",
-      link(recipePath(r)) +
-        "?" +
-        (byPerson(r) ? "personnes" : "quantite") +
-        "=" +
-        v,
+      link(recipePath(r)) + "?" + countKey + "=" + v,
     );
   }
   useEffect(() => {
@@ -241,7 +258,7 @@ export function RecipePage({ r }: { r: Recipe }) {
   async function share() {
     const url = new URL(link(recipePath(r)), location.origin);
     if (byPerson(r) || n !== (r.servings || 1))
-      url.searchParams.set(byPerson(r) ? "personnes" : "quantite", String(n));
+      url.searchParams.set(countKey, String(n));
     if (navigator.share) {
       try {
         await navigator.share({ title: r.title, url: url.href });
@@ -250,34 +267,39 @@ export function RecipePage({ r }: { r: Recipe }) {
         if ((err as Error).name === "AbortError") return;
       }
     }
-    await copy(url.href, "Lien copié !");
+    await copy(url.href, t("Lien copié !", "Link copied!"));
   }
   return (
     <article className="wrap recipe">
       <a className="textlink back" href={link("recettes")}>
         <ArrowLeft size={18} />
-        Toutes les recettes
+        {paths.recettes}
       </a>
       <div className="intro">
         <div className="hero-photo">
           <Photo r={r} large eager />
         </div>
         <div>
-          <div className="eyebrow">{r.categories.join(" · ")}</div>
+          <div className="eyebrow">{r.categories.map(label).join(" · ")}</div>
           <h1>{r.title}</h1>
           {r.description && <p>{r.description}</p>}
           {r.credits && (
             <p className="credit">
-              Par {r.credits.join(" et ")}
-              {r.inspiration && " · Inspiré de " + r.inspiration}
+              {t("Par", "By")} {r.credits.join(t(" et ", " and "))}
+              {r.inspiration &&
+                t(" · Inspiré de ", " · Inspired by ") + r.inspiration}
             </p>
           )}
           <div className="times">
-            {r.prepMin != null && <b>Préparation {r.prepMin} min</b>}
+            {r.prepMin != null && (
+              <b>
+                {t("Préparation", "Prep")} {r.prepMin} min
+              </b>
+            )}
             {r.cookMin != null && (
               <b>
-                {!!r.cookMin && "Cuisson "}
-                {cookText(r)}
+                {!!r.cookMin && t("Cuisson ", "Cook ")}
+                {cookText(r, lang)}
               </b>
             )}
             {r.totalMin != null && <b>Total {r.totalMin} min</b>}
@@ -286,11 +308,11 @@ export function RecipePage({ r }: { r: Recipe }) {
           <div className="actions">
             <button className="action" onClick={share}>
               <Share2 size={18} />
-              Partager
+              {t("Partager", "Share")}
             </button>
             <button className="action" onClick={() => window.print()}>
               <Printer size={18} />
-              Imprimer
+              {t("Imprimer", "Print")}
             </button>
           </div>
           {r.source && (
@@ -301,7 +323,7 @@ export function RecipePage({ r }: { r: Recipe }) {
               rel="noreferrer"
             >
               <Insta />
-              Publication Instagram
+              {t("Publication Instagram", "Original Instagram post")}
             </a>
           )}
         </div>
@@ -312,14 +334,19 @@ export function RecipePage({ r }: { r: Recipe }) {
           n={n}
           ratio={ratio}
           change={change}
-          copy={() => copy(shopping(r, ratio), "Liste de courses copiée !")}
+          copy={() =>
+            copy(
+              shopping(r, ratio, lang),
+              t("Liste de courses copiée !", "Shopping list copied!"),
+            )
+          }
         />
         <section>
           <div className="section-title">
-            <h2>Préparation</h2>
+            <h2>{t("Préparation", "Method")}</h2>
             <button className="primary" onClick={() => setCooking(true)}>
               <ChefHat size={20} />
-              Mode cuisine
+              {t("Mode cuisine", "Cooking mode")}
             </button>
           </div>
           <ol>
@@ -344,22 +371,24 @@ export function RecipePage({ r }: { r: Recipe }) {
           ref={(el) => {
             if (el && !el.open) el.showModal();
           }}
-          aria-label="Copie manuelle"
+          aria-label={t("Copie manuelle", "Copy manually")}
           onCancel={() => fallback("")}
         >
-          <h2>À copier</h2>
+          <h2>{t("À copier", "Copy this text")}</h2>
           <p>
-            La copie automatique est indisponible. Sélectionne le texte pour le
-            copier.
+            {t(
+              "La copie automatique est indisponible. Sélectionne le texte pour le copier.",
+              "Automatic copying isn’t available. Select the text to copy it.",
+            )}
           </p>
           <textarea
-            aria-label="Texte à copier"
+            aria-label={t("Texte à copier", "Text to copy")}
             readOnly
             value={manual}
             onFocus={(e) => e.currentTarget.select()}
           />
           <button className="primary" onClick={() => fallback("")}>
-            Fermer
+            {t("Fermer", "Close")}
           </button>
         </dialog>
       )}

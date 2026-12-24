@@ -26,37 +26,75 @@
   "ingredients": [
     {
       "name": "Courgettes",
-      "quantity": 2
+      "quantity": 2,
+      "en": {
+        "name": "Courgettes",
+        "aliases": [
+          "zucchini"
+        ]
+      }
     },
     {
       "name": "Ricotta",
       "quantity": 100,
-      "unit": "g"
+      "unit": "g",
+      "en": {
+        "name": "Ricotta"
+      }
     },
     {
       "name": "Feta",
       "quantity": 75,
-      "unit": "g"
+      "unit": "g",
+      "en": {
+        "name": "Feta"
+      }
     },
     {
-      "name": "Pignons de pin"
+      "name": "Pignons de pin",
+      "en": {
+        "name": "Pine nuts"
+      }
     },
     {
-      "name": "Menthe"
+      "name": "Menthe",
+      "en": {
+        "name": "Mint"
+      }
     },
     {
-      "name": "Zeste de citron"
+      "name": "Zeste de citron",
+      "en": {
+        "name": "Lemon zest"
+      }
     },
     {
-      "name": "Sel et poivre"
+      "name": "Sel et poivre",
+      "en": {
+        "name": "Salt and pepper"
+      }
     },
     {
-      "name": "Huile d’olive"
+      "name": "Huile d’olive",
+      "en": {
+        "name": "Olive oil"
+      }
     }
   ],
   "steps": [
     "Coupe les courgettes en gros morceaux et fais-les cuire 15 min à l’huile d’olive.",
     "Fouette la feta avec la ricotta. Ajoute un peu de zeste de citron, de l’huile d’olive et du poivre.",
     "Dresse le tout dans une assiette. Termine avec les pignons, le zeste de citron et la menthe. Bon appétit !"
-  ]
+  ],
+  "en": {
+    "slug": "courgettes-ricotta-feta",
+    "title": "Courgettes, ricotta & feta",
+    "description": "A spring plate of golden courgettes.",
+    "alt": "Golden courgettes, pine nuts and mint on whipped feta and ricotta",
+    "steps": [
+      "Cut the courgettes into chunks and cook them in olive oil for 15 minutes.",
+      "Whip the feta and ricotta together. Add a little lemon zest, olive oil and pepper.",
+      "Arrange everything on a plate. Finish with the pine nuts, lemon zest and mint. Enjoy!"
+    ]
+  }
 }

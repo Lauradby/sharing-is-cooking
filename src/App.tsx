@@ -2,9 +2,11 @@ import { Home } from "./Home";
 import { RecipePage } from "./RecipePage";
 import { Library, Fridge, Surprise } from "./Discovery";
 import { Header, Wordmark, Insta, Empty, Browse } from "./shared";
-import { recipes, recipePath, instagram, link } from "./data";
+import { recipePath, instagram, useSite, SiteContext, sites } from "./data";
+import type { Language } from "./locale";
 
 function Content({ path }: { path: string }) {
+  const { recipes, t, missing } = useSite();
   const r = recipes.find((r) => recipePath(r) === path);
   if (r) return <RecipePage r={r} />;
   switch (path) {
@@ -19,19 +21,22 @@ function Content({ path }: { path: string }) {
     default:
       return (
         <section className="wrap sub">
-          <h1>Page introuvable</h1>
-          <Empty heading="On retourne en cuisine ?">
+          <h1>{missing}</h1>
+          <Empty
+            heading={t("On retourne en cuisine ?", "Back to the kitchen?")}
+          >
             <Browse />
           </Empty>
         </section>
       );
   }
 }
-export function App({ path }: { path: string }) {
+export function App({ path, lang }: { path: string; lang: Language }) {
+  const { t, paths, link } = sites[lang];
   return (
-    <>
+    <SiteContext.Provider value={sites[lang]}>
       <a className="skip" href="#contenu">
-        Aller au contenu
+        {t("Aller au contenu", "Skip to content")}
       </a>
       <Header path={path} />
       <main id="contenu">
@@ -40,13 +45,13 @@ export function App({ path }: { path: string }) {
       <footer>
         <div className="wrap">
           <Wordmark />
-          <a href={link("on-mange-quoi")}>On mange quoi ?</a>
-          <a href={link("frigo")}>Dans mon frigo</a>
+          <a href={link("on-mange-quoi")}>{paths["on-mange-quoi"]}</a>
+          <a href={link("frigo")}>{paths.frigo}</a>
           <a href={instagram} target="_blank" rel="noreferrer">
             <Insta /> @sharing_is_cooking_
           </a>
         </div>
       </footer>
-    </>
+    </SiteContext.Provider>
   );
 }

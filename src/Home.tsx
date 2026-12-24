@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { base, link, recipePath, recipes } from "./data";
+import { base, useSite, recipePath } from "./data";
 import { Browse, Grid, Photo } from "./shared";
 import type { Recipe } from "./schema";
 
@@ -29,11 +29,12 @@ function Sketches() {
   );
 }
 function Snapshot({ r, side }: { r: Recipe; side: "left" | "right" }) {
+  const { link, t } = useSite();
   const name =
     r.id === "pates-pesto-courgette"
-      ? "Viva la pasta !"
+      ? t("Viva la pasta !", "Viva la pasta!")
       : r.id === "cookies-chocolat"
-        ? "Cookies choco"
+        ? t("Cookies choco", "Choc chip cookies")
         : r.title;
   return (
     <a
@@ -47,6 +48,7 @@ function Snapshot({ r, side }: { r: Recipe; side: "left" | "right" }) {
   );
 }
 function Cookbook() {
+  const { link, recipes, t } = useSite();
   const [opening, set] = useState(false);
   const timer = useRef<number>(0);
   useEffect(() => {
@@ -85,7 +87,9 @@ function Cookbook() {
     recipes.find((r) => r !== left);
   return (
     <section className={"scene paper" + (opening ? " opening" : "")}>
-      <h1 className="sr">Sharing is Cooking, le livre de recettes</h1>
+      <h1 className="sr">
+        Sharing is Cooking, {t("le livre de recettes", "the cookbook")}
+      </h1>
       <div className="tabletop">
         <Sketches />
         {left && <Snapshot r={left} side="left" />}
@@ -94,7 +98,8 @@ function Cookbook() {
           <div className="book" aria-hidden="true">
             <div className="bookmark" />
             <div className="pages">
-              <img src={base + "images/brand/oeuf.svg"} alt="" />À table !
+              <img src={base + "images/brand/oeuf.svg"} alt="" />
+              {t("À table !", "Let’s eat!")}
             </div>
             <div className="cover">
               <div className="title-art">
@@ -112,7 +117,7 @@ function Cookbook() {
             </div>
           </div>
           <span className="invitation">
-            Ouvrir le livre
+            {t("Ouvrir le livre", "Open the book")}
             <svg aria-hidden="true" viewBox="0 0 64 48">
               <path d="M3 42 Q46 45 52 6 M40 15 L52 5 L59 18" />
             </svg>
@@ -123,6 +128,7 @@ function Cookbook() {
   );
 }
 export function Home() {
+  const { t, recipes } = useSite();
   return (
     <>
       <Cookbook />
@@ -130,7 +136,8 @@ export function Home() {
         <section className="wrap latest">
           <div className="section-title">
             <h2>
-              Les dernières <span className="ink">recettes</span>
+              {t("Les dernières", "Latest")}{" "}
+              <span className="ink">{t("recettes", "recipes")}</span>
             </h2>
             <Browse />
           </div>

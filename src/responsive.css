@@ -51,6 +51,11 @@
     gap: 32px 18px;
   }
 }
+@media (max-width: 1000px) {
+  .personal > a span {
+    display: none;
+  }
+}
 @media (max-width: 920px) {
   .bar {
     min-height: 70px;
@@ -478,7 +483,23 @@
     gap: 8px;
   }
 }
+@media (max-width: 520px) {
+  .personal {
+    gap: 0;
+  }
+  .language {
+    gap: 0;
+    font-size: 0.77rem;
+  }
+  .language strong,
+  .personal .language a {
+    width: 29px;
+  }
+}
 @media (max-width: 365px) {
+  .personal > a {
+    display: none;
+  }
   .personal a {
     width: 34px;
   }

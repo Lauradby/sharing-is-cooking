@@ -1,6 +1,10 @@
 # Sharing is Cooking
 
-Le livre de recettes de [@sharing_is_cooking_](https://www.instagram.com/sharing_is_cooking_/). Les recettes sont en français et chaque fiche conserve son crédit et le lien de la publication d’origine quand ils existent.
+Le livre de recettes de [@sharing_is_cooking_](https://www.instagram.com/sharing_is_cooking_/). Le français reste la langue d’accueil. Le sélecteur **FR / EN** de l’en-tête ouvre la même page dans l’autre langue. Chaque fiche conserve ses crédits et son lien Instagram quand ils existent.
+
+[Version française locale](http://127.0.0.1:5173/sharing-is-cooking/) · [Local English version](http://127.0.0.1:5173/sharing-is-cooking/en/)
+
+L’adresse indique la langue. Les liens français existants restent valables et les liens anglais commencent par `/en/` après le nom du projet. Les recherches, les filtres de la bibliothèque et les portions indiquées dans le lien suivent le changement de langue. Le site conserve les unités métriques et les températures en degrés Celsius. La recherche reconnaît les ingrédients dans les deux langues.
 
 ## Le lancer chez soi
 
@@ -15,14 +19,14 @@ Ouvre [le livre local](http://localhost:5173/sharing-is-cooking/). Si ce port es
 
 | Commande | Utilité |
 | --- | --- |
-| `npm run validate` | Vérifie la structure, les identifiants, les mesures et les deux fichiers WebP de chaque fiche. |
+| `npm run validate` | Vérifie les deux traductions, les identifiants, les mesures et les deux fichiers WebP de chaque fiche. |
 | `npm test` | Teste le calcul, les fractions, les critères, le tirage et le schéma. |
 | `npm run build` | Valide, vérifie TypeScript, compile le site et génère le HTML. |
 | `npm run preview` | Sert la dernière compilation, généralement sur [le port 4173](http://localhost:4173/sharing-is-cooking/). |
 | `npx playwright install chromium --only-shell` | Installe une fois le navigateur des tests, uniquement pour le développement. |
 | `npm run test:e2e` | Après compilation, teste le site sur ordinateur et mobile, avec axe pour l’accessibilité. Libérer le port 4175. |
 
-Les tests de navigation utilisent notamment la tartiflette, les cèpes et les desserts du premier recueil. Si ces exemples changent, adapter les scénarios correspondants. Les tests de calcul et la compilation sont indépendants de ces plats.
+Les tests utilisent notamment la tartiflette, le risotto, la panna cotta et le sorbet à la tomate du premier recueil. Si ces exemples changent, adapter les scénarios correspondants. Les tests de calcul et la compilation sont indépendants de ces plats.
 
 ## Dépôt privé et passage de relais
 
@@ -60,12 +64,22 @@ Dans Codex, ouvrir le dossier cloné et joindre le texte, la photo, le rendement
 
    Le script corrige l’orientation, limite la largeur à 1 440 et 640 px, retire les métadonnées et crée `mon-plat.webp` et `mon-plat-sm.webp` dans `public/images/recipes/`. Pour remplacer explicitement les deux versions, ajouter `--replace`. Conserver l’original à part.
 
-2. Créer `recipes/mon-plat.json` sur le modèle de [la tartiflette](recipes/tartiflette.json) pour des portions connues ou de [l’assiette de courgettes](recipes/courgettes-ricotta-feta.json) pour des proportions sans rendement. Retirer toutes les données du modèle qui ne viennent pas de la nouvelle recette.
+2. Créer `recipes/mon-plat.json` sur le modèle de [la tartiflette](recipes/tartiflette.json) pour des portions connues ou de [l’assiette de courgettes](recipes/courgettes-ricotta-feta.json) pour des proportions sans rendement. Retirer toutes les données du modèle qui ne viennent pas de la nouvelle recette. Remplir aussi les champs anglais décrits ci-dessous.
 3. Vérifier `npm run validate`, `npm test`, `npm run build` puis la fiche avec `npm run preview`. Tester la recherche et les quantités. Valider uniquement les fichiers voulus dans Git et envoyer sur la branche autorisée.
+
+### Une fiche, deux langues
+
+Le texte principal est en français. Ajouter la traduction directement dans le même JSON. [Le risotto aux cèpes](recipes/risotto-aux-cepes.json) donne un exemple complet.
+
+- À la racine, `en` contient `slug`, `title`, `alt` et `steps`. Conserver le même nombre d’étapes et les mêmes références comme `{9}` ou `{yield}` à chaque étape. Traduire également `description`, `timeNote`, `scalingNote` et `yieldUnit` si la version française les contient. Les deux slugs doivent rester stables après publication.
+- Pour chaque ingrédient, ajouter `en.name` et traduire `note` et `group` quand ils existent. Les synonymes de recherche sont facultatifs dans `en.aliases`, par exemple `zucchini` pour `courgettes`.
+- Les nombres, unités, durées, crédits, photos et règles de calcul sont partagés. Les unités se traduisent automatiquement dans [kitchen.ts](src/kitchen.ts). Utiliser `en.unit` uniquement pour une gousse de vanille (`pod`) ou une feuille de gélatine (`sheet`).
+- Les catégories, tags et collections gardent une clé française commune aux deux versions. Pour un nouveau terme, ajouter sa traduction au dictionnaire dans [locale.ts](src/locale.ts). Les textes d’interface utilisent la fonction `t` de [data.ts](src/data.ts).
+- La génération produit une page HTML par langue avec titres, descriptions, données Recipe et liens alternatifs. Vérifier les deux adresses dans le navigateur avant l’envoi.
 
 ### Champs de la fiche
 
-Le [schéma Zod](src/schema.ts) est la référence. Un champ optionnel inconnu s’omet. Le seul champ nullable est `servings`.
+Le [schéma Zod bilingue](src/schema.ts) est la référence. Un champ optionnel inconnu s’omet. Le seul champ nullable est `servings`.
 
 | Champs | Règle |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Maintenance de Sharing is Cooking
 
-Ce dépôt contient le livre de recettes en français. Préserver la voix personnelle des contributeurs et le nom anglais. Garder un site statique, sans compte visiteur, sans suivi, sans serveur applicatif et sans dépendance à Codex pour son fonctionnement.
+Ce dépôt contient le livre de recettes en français par défaut et en anglais. Préserver la voix personnelle des contributeurs et le nom anglais. Garder un site statique, sans compte visiteur, sans suivi, sans serveur applicatif et sans dépendance à Codex pour son fonctionnement.
 
 ## Avant toute intervention
 
@@ -20,6 +20,14 @@ Ce dépôt contient le livre de recettes en français. Préserver la voix person
 7. Vérifier la base de calcul. `servings` désigne le rendement de l’ensemble. Pour des pièces, préciser `yieldUnit` au singulier. Si le rendement manque, le signaler et demander la valeur si nécessaire. Pour une recette volontairement sans rendement, inscrire `servings: null`. Ne pas déduire le nombre de personnes de la photo. Ne pas confondre une sauce pour une personne avec le rendement du plat complet.
 8. Conserver les temps et températures tels quels. Employer `prepMin`, `cookMin`, `cookMax` et `totalMin` seulement pour des durées certaines. Mentionner les durées partielles dans `timeNote`. Pour une quantité répétée dans une étape, utiliser `{0}` pour la première ligne d’ingrédient, `{1}` pour la suivante ou `{yield}` pour le rendement. Ces références incluent déjà l’unité des ingrédients. Employer `scaling: "fixed"` avec une note pour une exception individuelle et `locked: true` avec `scalingNote` si toute la recette doit rester fixe.
 
+## Maintenir les deux langues
+
+- Créer ou corriger les deux textes dans le même JSON, sans dupliquer les mesures, le fichier, les crédits, les photos ou les dates. Traduire fidèlement en français et en anglais britannique à partir de la source, avec une voix naturelle. Ne pas convertir les mesures et conserver les températures en °C.
+- Renseigner `en.slug`, `en.title`, `en.alt`, `en.steps` et la traduction de chaque champ descriptif présent parmi `description`, `yieldUnit`, `timeNote`, `scalingNote`. Vérifier les deux slugs et ne pas les modifier après publication. Garder les références de quantités dans chaque étape correspondante, y compris `{yield}`.
+- Chaque ingrédient comporte un objet `en` avec `name`, les traductions de `note` et `group` si présentes et, si utile, `aliases`. Les unités sont communes. Voir la panna cotta pour les deux exceptions `en.unit` documentées dans le README.
+- Conserver les clés françaises des catégories et tags. Ajouter les nouveaux termes au dictionnaire de `src/locale.ts`. Pour tout changement d’interface, fournir les deux libellés, y compris les noms accessibles, le partage et les messages d’erreur. Ne pas introduire de service de traduction.
+- Vérifier le schéma `bilingualSchema`, les liens FR et EN, les ingrédients, les références numériques, les deux modes cuisine, les images et les métadonnées des deux pages. Un retrait doit faire disparaître les deux adresses générées.
+
 ## Modifier ou retirer
 
 - **Correction.** Identifier la recette par son slug et sa source. Retoucher uniquement les champs demandés. Conserver `id` et `slug` afin que les liens restent valables. En cas de changement du rendement, contrôler toutes les mesures avec la source et vérifier les références numériques des étapes après tout réordonnancement. Aucune conversion supposée. Pour une nouvelle photo explicitement demandée, utiliser `--replace` uniquement sur le bon slug, après vérification des autres références. Mettre à jour le texte alternatif.
@@ -28,7 +36,7 @@ Ce dépôt contient le livre de recettes en français. Préserver la voix person
 
 ## Contrôler et publier
 
-1. Exécuter `npm run validate`, `npm test`, `npm run build`. Résoudre toute erreur liée à la modification. Vérifier la fiche dans `dist/recettes/mon-slug/index.html`, le titre et les métadonnées, puis ouvrir le site local avec `npm run preview` ou `npm run dev`.
+1. Exécuter `npm run validate`, `npm test`, `npm run build`. Résoudre toute erreur liée à la modification. Vérifier la fiche dans `dist/recettes/mon-slug/index.html` et `dist/en/recipes/english-slug/index.html`, le titre et les métadonnées, puis ouvrir le site local avec `npm run preview` ou `npm run dev`.
 2. Examiner le résultat en largeur mobile et ordinateur, y compris accents, recherche, image, légende, lien Instagram, regroupement des ingrédients et étapes. Comparer les quantités à la base originale puis à une autre taille. Vérifier la liste de courses et le mode cuisine. Contrôler les collections, les filtres et le tirage. Après modification du comportement, lancer `npm run test:e2e` sur la compilation fraîche. Installer le navigateur au besoin avec `npx playwright install chromium --only-shell`.
 3. Vérifier `git status --short`, `git diff` et les nouveaux fichiers. Si la demande autorise un commit, ajouter uniquement les chemins concernés avec `git add -- ...`, relire `git diff --cached --stat` et `git diff --cached`, puis créer un commit descriptif en français.
 4. Une demande explicite de publier la mise à jour sur GitHub autorise le commit et l’envoi correspondants. Vérifier le propriétaire du dépôt distant, la branche et les éventuelles protections. Sur la branche de publication autorisée, utiliser `git push origin main`. En présence de protections, suivre le processus de revue prévu. Ne jamais forcer un envoi, changer la visibilité, transférer la propriété ou activer Pages à l’occasion d’une simple mise à jour de recette.

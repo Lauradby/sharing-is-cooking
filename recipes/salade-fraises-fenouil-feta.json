@@ -25,28 +25,52 @@
   "cookMin": 0,
   "ingredients": [
     {
-      "name": "Fraises"
+      "name": "Fraises",
+      "en": {
+        "name": "Strawberries"
+      }
     },
     {
-      "name": "Concombre"
+      "name": "Concombre",
+      "en": {
+        "name": "Cucumber"
+      }
     },
     {
-      "name": "Fenouil"
+      "name": "Fenouil",
+      "en": {
+        "name": "Fennel"
+      }
     },
     {
-      "name": "Feta"
+      "name": "Feta",
+      "en": {
+        "name": "Feta"
+      }
     },
     {
-      "name": "Menthe"
+      "name": "Menthe",
+      "en": {
+        "name": "Mint"
+      }
     },
     {
-      "name": "Huile d’olive"
+      "name": "Huile d’olive",
+      "en": {
+        "name": "Olive oil"
+      }
     },
     {
-      "name": "Vinaigre de framboise"
+      "name": "Vinaigre de framboise",
+      "en": {
+        "name": "Raspberry vinegar"
+      }
     },
     {
-      "name": "Sel et poivre"
+      "name": "Sel et poivre",
+      "en": {
+        "name": "Salt and pepper"
+      }
     }
   ],
   "steps": [
@@ -54,5 +78,17 @@
     "Coupe les fraises et cisèle la menthe.",
     "Dispose le tout sur une assiette, émiette la feta par-dessus et parsème de menthe.",
     "Assaisonne avec l’huile d’olive, le vinaigre de framboise, du sel et du poivre. Régale-toi !"
-  ]
+  ],
+  "en": {
+    "slug": "strawberry-fennel-feta-salad",
+    "title": "Strawberry, fennel & feta salad",
+    "alt": "Strawberries, cucumber slices and crumbled feta on a blue plate",
+    "description": "A fresh, colourful salad.",
+    "steps": [
+      "Use a mandoline to slice the cucumber and fennel very thinly.",
+      "Slice the strawberries and finely chop the mint.",
+      "Arrange everything on a plate, crumble the feta over the top and sprinkle with mint.",
+      "Dress with olive oil, raspberry vinegar, salt and pepper. Enjoy!"
+    ]
+  }
 }

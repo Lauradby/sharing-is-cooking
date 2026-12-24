@@ -22,41 +22,77 @@
   "description": "Un apéro d’été tout en fraîcheur.",
   "ingredients": [
     {
-      "name": "Feuilles de riz"
+      "name": "Feuilles de riz",
+      "en": {
+        "name": "Rice paper sheets"
+      }
     },
     {
-      "name": "Huile végétale"
+      "name": "Huile végétale",
+      "en": {
+        "name": "Vegetable oil"
+      }
     },
     {
       "name": "Mozzarella",
-      "quantity": 1
+      "quantity": 1,
+      "en": {
+        "name": "Mozzarella"
+      }
     },
     {
-      "name": "Feuilles de basilic"
+      "name": "Feuilles de basilic",
+      "en": {
+        "name": "Basil leaves"
+      }
     },
     {
-      "name": "Pistaches"
+      "name": "Pistaches",
+      "en": {
+        "name": "Pistachios"
+      }
     },
     {
-      "name": "Huile d’olive"
+      "name": "Huile d’olive",
+      "en": {
+        "name": "Olive oil"
+      }
     },
     {
-      "name": "Citron"
+      "name": "Citron",
+      "en": {
+        "name": "Lemon"
+      }
     },
     {
-      "name": "Sel et poivre"
+      "name": "Sel et poivre",
+      "en": {
+        "name": "Salt and pepper"
+      }
     },
     {
       "name": "Saumon",
-      "note": "garniture au choix"
+      "note": "garniture au choix",
+      "en": {
+        "name": "Salmon",
+        "note": "optional topping"
+      }
     },
     {
       "name": "Concombre",
-      "note": "garniture au choix"
+      "note": "garniture au choix",
+      "en": {
+        "name": "Cucumber",
+        "note": "optional topping"
+      }
     },
     {
       "name": "Avocat",
-      "note": "garniture au choix"
+      "note": "garniture au choix",
+      "en": {
+        "name": "Avocado",
+        "note": "optional topping"
+      }
     }
   ],
   "steps": [
@@ -65,5 +101,18 @@
     "Fais frire les carrés dans l’huile végétale. Cinq à six secondes suffisent !",
     "Garnis tes tacos de crème et ajoute ce qui te fait envie, par exemple du saumon, du concombre ou de l’avocat.",
     "Bon apéro !"
-  ]
+  ],
+  "en": {
+    "slug": "rice-paper-tacos",
+    "title": "Rice paper tacos",
+    "alt": "Rice paper squares topped with salmon and avocado",
+    "description": "A fresh little bite for summer drinks.",
+    "steps": [
+      "Cut the rice paper into small squares.",
+      "Blend the basil with the olive oil, mozzarella, pistachios and lemon until creamy.",
+      "Fry the squares in vegetable oil. Five or six seconds is all it takes!",
+      "Spoon the basil cream onto your tacos and add whatever takes your fancy, like salmon, cucumber or avocado.",
+      "Enjoy with drinks!"
+    ]
+  }
 }

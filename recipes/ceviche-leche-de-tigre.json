@@ -28,54 +28,103 @@
       "aliases": [
         "dorade",
         "poisson"
-      ]
+      ],
+      "en": {
+        "name": "Cod, sea bass or sea bream",
+        "aliases": [
+          "fish"
+        ]
+      }
     },
     {
       "name": "Lait de coco",
       "quantity": 200,
-      "unit": "ml"
+      "unit": "ml",
+      "en": {
+        "name": "Coconut milk"
+      }
     },
     {
       "name": "Citrons verts",
       "quantity": 2,
-      "note": "pour le jus"
+      "note": "pour le jus",
+      "en": {
+        "name": "Limes",
+        "note": "for the juice"
+      }
     },
     {
       "name": "Gingembre",
       "quantity": 1,
-      "unit": "morceau"
+      "unit": "morceau",
+      "en": {
+        "name": "Ginger"
+      }
     },
     {
       "name": "Citronnelle",
       "quantity": 1,
-      "unit": "tige"
+      "unit": "tige",
+      "en": {
+        "name": "Lemongrass"
+      }
     },
     {
       "name": "Ail",
       "quantity": 1,
-      "unit": "gousse"
+      "unit": "gousse",
+      "en": {
+        "name": "Garlic"
+      }
     },
     {
       "name": "Coriandre",
-      "note": "à ton goût"
+      "note": "à ton goût",
+      "en": {
+        "name": "Coriander",
+        "note": "to taste",
+        "aliases": [
+          "cilantro"
+        ]
+      }
     },
     {
       "name": "Oignon rouge",
-      "quantity": 1
+      "quantity": 1,
+      "en": {
+        "name": "Red onion"
+      }
     },
     {
-      "name": "Sel et poivre"
+      "name": "Sel et poivre",
+      "en": {
+        "name": "Salt and pepper"
+      }
     },
     {
-      "name": "Huile d’olive"
+      "name": "Huile d’olive",
+      "en": {
+        "name": "Olive oil"
+      }
     },
     {
       "name": "Piment",
-      "note": "facultatif"
+      "note": "facultatif",
+      "en": {
+        "name": "Chilli",
+        "note": "optional",
+        "aliases": [
+          "chili"
+        ]
+      }
     },
     {
       "name": "Avocat et mangue",
-      "note": "pour la garniture"
+      "note": "pour la garniture",
+      "en": {
+        "name": "Avocado and mango",
+        "note": "for the topping"
+      }
     }
   ],
   "steps": [
@@ -84,5 +133,18 @@
     "Réserve le leche de tigre au réfrigérateur au moins 30 min. Tu peux y ajouter le poisson pour le faire mariner ou l’ajouter au moment de servir.",
     "Coupe l’avocat et la mangue en petits dés et émince très finement l’oignon rouge.",
     "Sers le ceviche avec sa garniture. Bon appétit !"
-  ]
+  ],
+  "en": {
+    "slug": "ceviche-with-leche-de-tigre",
+    "title": "Ceviche with leche de tigre",
+    "alt": "Fish ceviche with mango and avocado",
+    "timeNote": "Chill for at least 30 minutes.",
+    "steps": [
+      "Dice the fish and leave it to marinate with salt, pepper and a drizzle of olive oil.",
+      "Blend the ingredients for the leche de tigre until smooth, then strain.",
+      "Chill the leche de tigre for at least 30 minutes. You can let the fish marinate in it or add the fish just before serving.",
+      "Finely dice the avocado and mango and slice the red onion as thinly as you can.",
+      "Serve the ceviche with the toppings. Enjoy!"
+    ]
+  }
 }

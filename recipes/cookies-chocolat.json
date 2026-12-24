@@ -31,53 +31,88 @@
     {
       "name": "Beurre doux",
       "quantity": 125,
-      "unit": "g"
+      "unit": "g",
+      "en": {
+        "name": "Unsalted butter"
+      }
     },
     {
       "name": "Cassonade blonde",
       "quantity": 100,
-      "unit": "g"
+      "unit": "g",
+      "en": {
+        "name": "Light brown sugar"
+      }
     },
     {
       "name": "Sucre blanc",
       "quantity": 75,
-      "unit": "g"
+      "unit": "g",
+      "en": {
+        "name": "White sugar"
+      }
     },
     {
       "name": "Œuf",
       "quantity": 1,
-      "note": "calibre moyen"
+      "note": "calibre moyen",
+      "en": {
+        "name": "Egg",
+        "note": "medium"
+      }
     },
     {
       "name": "Vanille",
       "quantity": 1,
       "unit": "c. à café",
-      "note": "facultatif"
+      "note": "facultatif",
+      "en": {
+        "name": "Vanilla",
+        "note": "optional"
+      }
     },
     {
       "name": "Farine",
       "quantity": 300,
-      "unit": "g"
+      "unit": "g",
+      "en": {
+        "name": "Flour"
+      }
     },
     {
       "name": "Levure chimique",
       "quantity": 1.5,
-      "unit": "c. à café"
+      "unit": "c. à café",
+      "en": {
+        "name": "Baking powder"
+      }
     },
     {
       "name": "Bicarbonate de soude",
       "quantity": 0.5,
-      "unit": "c. à café"
+      "unit": "c. à café",
+      "en": {
+        "name": "Bicarbonate of soda",
+        "aliases": [
+          "baking soda"
+        ]
+      }
     },
     {
       "name": "Sel de mer",
       "quantity": 0.5,
-      "unit": "c. à café"
+      "unit": "c. à café",
+      "en": {
+        "name": "Sea salt"
+      }
     },
     {
       "name": "Pépites de chocolat",
       "quantity": 300,
-      "unit": "g"
+      "unit": "g",
+      "en": {
+        "name": "Chocolate chips"
+      }
     }
   ],
   "steps": [
@@ -91,5 +126,25 @@
     "Pose les boules sur une plaque recouverte de papier cuisson. J’en mets quatre par plaque.",
     "Enfourne pour 12 à 14 min. Je les laisse s’étaler tout seuls, mais si tu préfères les cookies plats, aplatis-les un peu avant cuisson.",
     "Laisse-les refroidir sur la plaque au moins 30 min. Ils vont continuer à cuire. ENJOY !"
-  ]
+  ],
+  "en": {
+    "slug": "chocolate-chip-cookies",
+    "title": "Chocolate chip cookies",
+    "yieldUnit": "cookie",
+    "alt": "Golden cookies studded with big chocolate chips on a metal tray",
+    "timeNote": "Allow at least 30 minutes for chilling, then 30 minutes for cooling.",
+    "scalingNote": "Keep the cookies the same size and bake them in batches of four.",
+    "steps": [
+      "Cream the butter and both sugars together. I use the paddle attachment on my stand mixer.",
+      "Beat in the egg. If you’re using vanilla, now’s the time!",
+      "Add the flour, baking powder, bicarbonate of soda and salt. Mix until the dough comes together.",
+      "Fold in the chocolate chips so they’re evenly distributed.",
+      "Divide the dough into {yield} balls, about 120 g each.",
+      "Pop them in the freezer for at least 30 minutes or in the fridge for about an hour.",
+      "Meanwhile, preheat the oven to 180 °C fan or 200 °C conventional. If your oven runs hot, aim for 160 to 170 °C instead.",
+      "Place the balls on a baking tray lined with baking paper. I put four on each tray.",
+      "Bake for 12 to 14 minutes. I let mine spread on their own, but if you prefer flatter cookies, press them down a little before baking.",
+      "Leave them on the tray to cool for at least 30 minutes. They’ll keep cooking as they cool. ENJOY!"
+    ]
+  }
 }

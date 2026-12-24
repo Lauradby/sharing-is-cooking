@@ -1,7 +1,8 @@
 import { useState, useEffect } from "react";
 import { ArrowRight, Clock3, Menu, X, Minus, Plus } from "lucide-react";
 import type { Recipe } from "./schema";
-import { base, instagram, link, recipePath, paths } from "./data";
+import { base, instagram, useSite, recipePath, sites } from "./data";
+import { languages, switchQuery, type Language } from "./locale";
 export function Insta() {
   return (
     <svg
@@ -20,11 +21,12 @@ export function Insta() {
   );
 }
 export function Wordmark() {
+  const { t, link } = useSite();
   return (
     <a
       className="wordmark"
       href={link()}
-      aria-label="Sharing is Cooking, accueil"
+      aria-label={t("Sharing is Cooking, accueil", "Sharing is Cooking, home")}
     >
       <img src={base + "images/brand/oeuf.svg"} width="45" height="45" alt="" />
       Sharing is Cooking
@@ -32,6 +34,7 @@ export function Wordmark() {
   );
 }
 export function Header({ path }: { path: string }) {
+  const { link, paths, t, lang } = useSite();
   const [open, set] = useState(false);
   useEffect(() => {
     function key(e: KeyboardEvent) {
@@ -59,7 +62,7 @@ export function Header({ path }: { path: string }) {
         </button>
         <nav
           id="links"
-          aria-label="Navigation principale"
+          aria-label={t("Navigation principale", "Main navigation")}
           className={open ? "show" : ""}
         >
           {["recettes", "on-mange-quoi", "frigo"].map((p) => (
@@ -73,6 +76,38 @@ export function Header({ path }: { path: string }) {
           ))}
         </nav>
         <div className="personal">
+          <div
+            className="language"
+            role="group"
+            aria-label={t("Langue", "Language")}
+          >
+            {languages.map((code) => {
+              const name = code === "fr" ? "Français" : "English";
+              return code === lang ? (
+                <strong key={code} lang={code} aria-current="true" title={name}>
+                  {code.toUpperCase()}
+                </strong>
+              ) : (
+                <a
+                  key={code}
+                  lang={code}
+                  hrefLang={code}
+                  aria-label={code.toUpperCase() + " · " + name}
+                  title={name}
+                  href={sites[code].link(path === "404" ? "" : path)}
+                  onClick={(event) => {
+                    event.currentTarget.search = switchQuery(
+                      location.search,
+                      code,
+                    );
+                    event.currentTarget.hash = location.hash;
+                  }}
+                >
+                  {code.toUpperCase()}
+                </a>
+              );
+            })}
+          </div>
           <a
             href={instagram}
             aria-label="Instagram"
@@ -87,10 +122,14 @@ export function Header({ path }: { path: string }) {
     </header>
   );
 }
-export const cookText = (r: Recipe) =>
+export const cookText = (r: Recipe, lang: Language) =>
   r.cookMin === 0
-    ? "Sans cuisson"
-    : r.cookMin + (r.cookMax ? " à " + r.cookMax : "") + " min";
+    ? lang === "en"
+      ? "No cooking"
+      : "Sans cuisson"
+    : r.cookMin +
+      (r.cookMax ? (lang === "en" ? " to " : " à ") + r.cookMax : "") +
+      " min";
 export function Photo({
   r,
   large = false,
@@ -126,6 +165,7 @@ export function Card({
   detail?: string;
   eager?: boolean;
 }) {
+  const { link, t, label, lang } = useSite();
   return (
     <article className="card">
       <a href={link(recipePath(r))}>
@@ -133,17 +173,17 @@ export function Card({
           <Photo r={r} eager={eager} />
         </div>
         <div className="meta">
-          <span>{r.categories[0]}</span>
+          <span>{label(r.categories[0])}</span>
           {r.prepMin != null ? (
             <span>
               <Clock3 />
-              Prépa. {r.prepMin} min
+              {t("Prépa.", "Prep")} {r.prepMin} min
             </span>
           ) : r.cookMin != null ? (
             <span>
               <Clock3 />
-              {!!r.cookMin && "Cuisson "}
-              {cookText(r)}
+              {!!r.cookMin && t("Cuisson ", "Cook ")}
+              {cookText(r, lang)}
             </span>
           ) : null}
         </div>
@@ -163,9 +203,10 @@ export function Grid({ items }: { items: Recipe[] }) {
   );
 }
 export function Browse() {
+  const { link, paths } = useSite();
   return (
     <a className="textlink" href={link("recettes")}>
-      Toutes les recettes <ArrowRight size={20} />
+      {paths.recettes} <ArrowRight size={20} />
     </a>
   );
 }
@@ -184,11 +225,12 @@ export function Counter({
   change: (n: number) => void;
   label: string;
 }) {
+  const { t } = useSite();
   return (
     <div className="counter">
       <button
         type="button"
-        aria-label="Diminuer"
+        aria-label={t("Diminuer", "Decrease")}
         disabled={value <= min}
         onClick={() => change(value - step)}
       >
@@ -197,7 +239,7 @@ export function Counter({
       <span aria-live="polite">{label}</span>
       <button
         type="button"
-        aria-label="Augmenter"
+        aria-label={t("Augmenter", "Increase")}
         disabled={value >= max}
         onClick={() => change(value + step)}
       >
@@ -208,15 +250,16 @@ export function Counter({
 }
 export function Empty({
   children,
-  heading = "Aucune recette trouvée",
+  heading,
 }: {
   children: React.ReactNode;
   heading?: string;
 }) {
+  const { t } = useSite();
   return (
     <div className="empty" role="status">
       <img width="66" height="66" alt="" src={base + "images/brand/oeuf.svg"} />
-      <h2>{heading}</h2>
+      <h2>{heading ?? t("Aucune recette trouvée", "No recipes found")}</h2>
       {children}
     </div>
   );

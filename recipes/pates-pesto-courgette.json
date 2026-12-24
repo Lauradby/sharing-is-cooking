@@ -25,46 +25,85 @@
   "timeNote": "Environ 15 min pour les tomates.",
   "ingredients": [
     {
-      "name": "Pâtes fraîches"
+      "name": "Pâtes fraîches",
+      "en": {
+        "name": "Fresh pasta"
+      }
     },
     {
       "name": "Courgettes",
-      "quantity": 2
+      "quantity": 2,
+      "en": {
+        "name": "Courgettes",
+        "aliases": [
+          "zucchini"
+        ]
+      }
     },
     {
       "name": "Ail",
-      "note": "1 à 2 gousses"
+      "note": "1 à 2 gousses",
+      "en": {
+        "name": "Garlic",
+        "note": "1 to 2 cloves"
+      }
     },
     {
       "name": "Citron",
-      "quantity": 0.5
+      "quantity": 0.5,
+      "en": {
+        "name": "Lemon"
+      }
     },
     {
       "name": "Pignons, amandes ou noix de cajou",
       "quantity": 1,
-      "unit": "poignée"
+      "unit": "poignée",
+      "en": {
+        "name": "Pine nuts, almonds or cashews"
+      }
     },
     {
       "name": "Parmesan",
-      "note": "deux gros morceaux et un peu pour servir"
+      "note": "deux gros morceaux et un peu pour servir",
+      "en": {
+        "name": "Parmesan",
+        "note": "two large chunks, plus a little to serve"
+      }
     },
     {
       "name": "Basilic",
       "quantity": 1,
-      "unit": "bouquet"
+      "unit": "bouquet",
+      "en": {
+        "name": "Basil"
+      }
     },
     {
-      "name": "Mozzarella ou mozzarella di bufala"
+      "name": "Mozzarella ou mozzarella di bufala",
+      "en": {
+        "name": "Mozzarella or buffalo mozzarella"
+      }
     },
     {
       "name": "Tomates cerises",
-      "note": "beaucoup !"
+      "note": "beaucoup !",
+      "en": {
+        "name": "Cherry tomatoes",
+        "note": "lots!"
+      }
     },
     {
-      "name": "Sel et poivre"
+      "name": "Sel et poivre",
+      "en": {
+        "name": "Salt and pepper"
+      }
     },
     {
-      "name": "Huile d’olive"
+      "name": "Huile d’olive",
+      "en": {
+        "name": "Olive oil"
+      }
     }
   ],
   "steps": [
@@ -72,5 +111,18 @@
     "Coupe les tomates cerises en deux et fais-les revenir à l’huile d’olive environ 15 min.",
     "Coupe la mozzarella en petits morceaux, sale, poivre et arrose d’huile d’olive.",
     "Fais cuire les pâtes, assemble le tout et termine par un peu de parmesan fraîchement râpé. Viva la pasta !"
-  ]
+  ],
+  "en": {
+    "slug": "courgette-pesto-pasta",
+    "title": "Courgette pesto pasta",
+    "alt": "Fresh pasta with pesto, cherry tomatoes and mozzarella",
+    "timeNote": "Allow about 15 minutes for the tomatoes.",
+    "scalingNote": "The amounts of garlic and Parmesan are for the whole recipe.",
+    "steps": [
+      "For the pesto, blend the courgettes with the lemon juice, nuts, garlic, basil and both chunks of Parmesan. Season to taste.",
+      "Halve the cherry tomatoes and sauté them in olive oil for about 15 minutes.",
+      "Cut the mozzarella into small pieces, season with salt and pepper and drizzle with olive oil.",
+      "Cook the pasta, toss everything together and finish with a little freshly grated Parmesan. Viva la pasta!"
+    ]
+  }
 }

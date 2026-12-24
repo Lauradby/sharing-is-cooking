@@ -209,6 +209,38 @@ nav [aria-current]:after {
 footer a {
   gap: 8px;
 }
+.personal {
+  gap: clamp(10px, 1.3vw, 24px);
+}
+.language {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  font-size: 0.82rem;
+  letter-spacing: 0.03em;
+}
+.language strong,
+.personal .language a {
+  display: grid;
+  place-items: center;
+  min-height: 40px;
+  width: 35px;
+  padding: 0;
+}
+.language strong {
+  position: relative;
+  font-weight: 800;
+}
+.language strong::after {
+  content: "";
+  position: absolute;
+  bottom: 6px;
+  width: 65%;
+  height: 3px;
+  border-radius: 60%;
+  background: var(--yellow);
+  transform: rotate(-5deg);
+}
 .personal a:hover,
 footer a:hover,
 .textlink:hover {
