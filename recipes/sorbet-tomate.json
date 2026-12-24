@@ -1,0 +1,63 @@
+{
+  "id": "sorbet-tomate",
+  "slug": "sorbet-tomate",
+  "title": "Sorbet à la tomate",
+  "source": "https://www.instagram.com/sharing_is_cooking_/p/DMgDrR4oBVY/",
+  "published": "2025-07-24",
+  "credits": [
+    "@ldebiolley"
+  ],
+  "categories": [
+    "Apéro",
+    "Entrée",
+    "Végétarien"
+  ],
+  "tags": [
+    "Été",
+    "Glace",
+    "Sans cuisson"
+  ],
+  "image": "images/recipes/sorbet-tomate.webp",
+  "imagePosition": "50% 85%",
+  "alt": "Sorbet à la tomate servi avec du basilic",
+  "servings": null,
+  "cookMin": 0,
+  "timeNote": "Au moins 5 h au congélateur.",
+  "ingredients": [
+    {
+      "name": "Tomates",
+      "quantity": 3
+    },
+    {
+      "name": "Concentré de tomate",
+      "quantity": 1,
+      "unit": "c. à soupe"
+    },
+    {
+      "name": "Huile d’olive",
+      "quantity": 1,
+      "unit": "c. à soupe",
+      "note": "et un filet pour servir"
+    },
+    {
+      "name": "Vinaigre de cidre ou balsamique"
+    },
+    {
+      "name": "Citron",
+      "quantity": 0.5
+    },
+    {
+      "name": "Ciboulette, persil, basilic"
+    },
+    {
+      "name": "Sel, poivre et sucre",
+      "note": "selon ton goût"
+    }
+  ],
+  "steps": [
+    "Mixe tous les ingrédients et ajuste l’assaisonnement à ton goût.",
+    "Laisse au congélateur une nuit, au moins 5 h.",
+    "Au moment de servir, mixe à nouveau pour obtenir une texture entre le sorbet et le granité.",
+    "Ajoute un filet d’huile d’olive et quelques feuilles de basilic frais. Régale-toi !"
+  ]
+}

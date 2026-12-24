@@ -1,0 +1,42 @@
+{
+  "name": "sharing-is-cooking",
+  "version": "1.0.0",
+  "description": "Le livre de recettes de Sharing is Cooking",
+  "scripts": {
+    "dev": "vite",
+    "photo": "node scripts/photo.mjs",
+    "validate": "tsx scripts/validate.ts",
+    "test": "tsx --test tests/*.test.ts",
+    "build": "npm run validate && tsc && vite build && vite build --ssr src/render.tsx --outDir .ssr && node .ssr/render.js",
+    "preview": "vite preview",
+    "test:e2e": "playwright test"
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/fraunces": "^5.3.2",
+    "@fontsource/caveat": "^5.3.1",
+    "@fontsource/leckerli-one": "^5.3.1",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "prettier": "^3.10.3",
+    "sharp": "^0.35.6",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

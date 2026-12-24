@@ -1,0 +1,70 @@
+{
+  "id": "panna-cotta-vanille",
+  "slug": "panna-cotta-vanille",
+  "title": "Panna cotta vanille & fraises",
+  "source": "https://www.instagram.com/sharing_is_cooking_/p/C_prOl4IA48/",
+  "published": "2024-09-08",
+  "credits": [
+    "@rodolphe_dyve"
+  ],
+  "categories": [
+    "Dessert"
+  ],
+  "tags": [
+    "Verrines",
+    "Fruits",
+    "Été"
+  ],
+  "image": "images/recipes/panna-cotta-vanille.webp",
+  "alt": "Verrine de panna cotta, coulis de fraises et myrtilles",
+  "servings": 6,
+  "timeNote": "Au moins 3 h au réfrigérateur.",
+  "ingredients": [
+    {
+      "name": "Gélatine",
+      "quantity": 3.5,
+      "unit": "feuille"
+    },
+    {
+      "name": "Lait",
+      "quantity": 190,
+      "unit": "ml"
+    },
+    {
+      "name": "Crème double",
+      "quantity": 500,
+      "unit": "ml"
+    },
+    {
+      "name": "Sucre",
+      "quantity": 75,
+      "unit": "g",
+      "note": "et un peu pour les fraises"
+    },
+    {
+      "name": "Vanille",
+      "quantity": 1,
+      "unit": "gousse",
+      "note": "ou extrait de vanille"
+    },
+    {
+      "name": "Fraises fraîches"
+    },
+    {
+      "name": "Fruits au choix",
+      "note": "pour décorer"
+    },
+    {
+      "name": "Eau froide",
+      "note": "pour la gélatine"
+    }
+  ],
+  "steps": [
+    "Plonge les feuilles de gélatine dans un bol d’eau froide pendant 6 min.",
+    "Verse le lait, la crème, le sucre et la vanille dans une casserole. Porte à frémissement puis retire du feu.",
+    "Essore la gélatine, ajoute-la dans la casserole et mélange.",
+    "Répartis la préparation dans des verres ou des verrines. Laisse au réfrigérateur au moins 3 h.",
+    "Au moment de servir, mixe les fraises avec un peu de sucre et verse sur la panna cotta.",
+    "Décore avec les fruits de ton choix. Régale-toi !"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "minestrone",
+  "slug": "minestrone",
+  "title": "Minestrone aux haricots blancs",
+  "source": "https://www.instagram.com/sharing_is_cooking_/p/DHHGP4lI824/",
+  "published": "2025-03-12",
+  "credits": [
+    "@ldebiolley"
+  ],
+  "categories": [
+    "Dîner",
+    "Déjeuner",
+    "Entrée"
+  ],
+  "tags": [
+    "Soupe",
+    "Légumes",
+    "Italie"
+  ],
+  "image": "images/recipes/minestrone.webp",
+  "alt": "Minestrone aux légumes et aux haricots blancs",
+  "servings": null,
+  "timeNote": "Environ 7 min pour faire revenir les légumes puis 20 min à couvert.",
+  "ingredients": [
+    {
+      "name": "Tomates",
+      "note": "fraîches ou en boîte"
+    },
+    {
+      "name": "Carottes"
+    },
+    {
+      "name": "Céleri"
+    },
+    {
+      "name": "Oignons"
+    },
+    {
+      "name": "Ail"
+    },
+    {
+      "name": "Haricots blancs"
+    },
+    {
+      "name": "Pesto ou feuilles de basilic"
+    },
+    {
+      "name": "Parmesan"
+    },
+    {
+      "name": "Huile d’olive"
+    },
+    {
+      "name": "Eau"
+    },
+    {
+      "name": "Sel et poivre"
+    },
+    {
+      "name": "Laurier",
+      "quantity": 2,
+      "unit": "feuille"
+    }
+  ],
+  "steps": [
+    "Émince les carottes, le céleri, les oignons et l’ail. Fais-les revenir dans une bonne quantité d’huile d’olive environ 7 min.",
+    "Ajoute les tomates, un peu d’eau et les feuilles de laurier. Couvre et laisse cuire à feu moyen pendant 20 min.",
+    "Une fois les légumes cuits, ajoute les haricots blancs et le pesto ou les feuilles de basilic.",
+    "Assaisonne à ton goût.",
+    "Sers bien chaud avec un peu de parmesan !"
+  ]
+}

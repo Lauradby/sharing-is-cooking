@@ -1,0 +1,66 @@
+{
+  "id": "tarte-aux-pommes",
+  "slug": "tarte-aux-pommes",
+  "title": "Tarte aux pommes",
+  "source": "https://www.instagram.com/sharing_is_cooking_/p/DNLt16JoxyO/",
+  "published": "2025-08-10",
+  "credits": [
+    "@camillegal_34"
+  ],
+  "categories": [
+    "Dessert",
+    "Goûter",
+    "Végétarien"
+  ],
+  "tags": [
+    "Au four",
+    "Automne",
+    "À partager",
+    "Tarte"
+  ],
+  "image": "images/recipes/tarte-aux-pommes.webp",
+  "alt": "Fines lamelles de pommes disposées en rosace sur une tarte",
+  "servings": null,
+  "timeNote": "Compote 30 min minimum, pâte 30 min au frais, tarte 25 min au four.",
+  "locked": true,
+  "scalingNote": "Les quantités et la répartition des pommes sont données pour une tarte entière.",
+  "ingredients": [
+    {
+      "name": "Petites pommes",
+      "quantity": 15
+    },
+    {
+      "name": "Cannelle"
+    },
+    {
+      "name": "Farine",
+      "quantity": 200,
+      "unit": "g",
+      "group": "Pâte à tarte"
+    },
+    {
+      "name": "Beurre",
+      "quantity": 100,
+      "unit": "g",
+      "group": "Pâte à tarte"
+    },
+    {
+      "name": "Sucre glace",
+      "quantity": 80,
+      "unit": "g",
+      "group": "Pâte à tarte"
+    },
+    {
+      "name": "Œuf",
+      "quantity": 1,
+      "group": "Pâte à tarte"
+    }
+  ],
+  "steps": [
+    "Pour la compote, coupe 7 ou 8 pommes en petits morceaux. Fais-les cuire au moins 30 min à feu doux avec un peu de cannelle, jusqu’à pouvoir les écraser facilement.",
+    "Pendant ce temps, travaille le beurre avec le sucre glace jusqu’à obtenir une texture lisse. Ajoute l’œuf puis la farine. Forme une pâte et laisse-la 30 min au frais.",
+    "Coupe les autres pommes en fines lamelles.",
+    "Étale la pâte dans le moule, pique-la, étale la compote puis dispose les lamelles de pommes par-dessus.",
+    "Enfourne 25 min à 180 °C et régale-toi !"
+  ]
+}

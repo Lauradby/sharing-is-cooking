@@ -1,0 +1,69 @@
+{
+  "id": "tacos-feuilles-de-riz",
+  "slug": "tacos-feuilles-de-riz",
+  "title": "Tacos de feuilles de riz",
+  "source": "https://www.instagram.com/sharing_is_cooking_/p/C9POpYyo4XC/",
+  "published": "2024-07-10",
+  "credits": [
+    "@camillegal_34"
+  ],
+  "categories": [
+    "Apéro",
+    "Entrée"
+  ],
+  "tags": [
+    "Été",
+    "À partager",
+    "Poisson"
+  ],
+  "image": "images/recipes/tacos-feuilles-de-riz.webp",
+  "alt": "Carrés de feuille de riz garnis de saumon et d’avocat",
+  "servings": null,
+  "description": "Un apéro d’été tout en fraîcheur.",
+  "ingredients": [
+    {
+      "name": "Feuilles de riz"
+    },
+    {
+      "name": "Huile végétale"
+    },
+    {
+      "name": "Mozzarella",
+      "quantity": 1
+    },
+    {
+      "name": "Feuilles de basilic"
+    },
+    {
+      "name": "Pistaches"
+    },
+    {
+      "name": "Huile d’olive"
+    },
+    {
+      "name": "Citron"
+    },
+    {
+      "name": "Sel et poivre"
+    },
+    {
+      "name": "Saumon",
+      "note": "garniture au choix"
+    },
+    {
+      "name": "Concombre",
+      "note": "garniture au choix"
+    },
+    {
+      "name": "Avocat",
+      "note": "garniture au choix"
+    }
+  ],
+  "steps": [
+    "Découpe les feuilles de riz en petits carrés.",
+    "Mixe le basilic avec l’huile d’olive, la mozzarella, les pistaches et le citron pour obtenir une crème.",
+    "Fais frire les carrés dans l’huile végétale. Cinq à six secondes suffisent !",
+    "Garnis tes tacos de crème et ajoute ce qui te fait envie, par exemple du saumon, du concombre ou de l’avocat.",
+    "Bon apéro !"
+  ]
+}

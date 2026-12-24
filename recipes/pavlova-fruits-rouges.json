@@ -1,0 +1,59 @@
+{
+  "id": "pavlova-fruits-rouges",
+  "slug": "pavlova-fruits-rouges",
+  "title": "Pavlova aux fruits rouges",
+  "source": "https://www.instagram.com/sharing_is_cooking_/p/DS0SDWfDZlc/",
+  "published": "2025-12-28",
+  "credits": [
+    "@camillegal_34"
+  ],
+  "categories": [
+    "Dessert",
+    "Végétarien"
+  ],
+  "tags": [
+    "À partager",
+    "Fruits",
+    "Meringue"
+  ],
+  "image": "images/recipes/pavlova-fruits-rouges.webp",
+  "alt": "Pavlova garnie de framboises, mûres, myrtilles et feuilles de menthe",
+  "servings": null,
+  "cookMin": 10,
+  "timeNote": "Cuisson du coulis uniquement, avec des meringues déjà prêtes.",
+  "ingredients": [
+    {
+      "name": "Meringues",
+      "note": "maison ou achetées"
+    },
+    {
+      "name": "Crème à fouetter"
+    },
+    {
+      "name": "Sucre glace",
+      "note": "un peu"
+    },
+    {
+      "name": "Fruits rouges frais"
+    },
+    {
+      "name": "Feuilles de menthe"
+    },
+    {
+      "name": "Fruits rouges surgelés",
+      "group": "Coulis"
+    },
+    {
+      "name": "Sucre",
+      "quantity": 2,
+      "unit": "c. à soupe",
+      "group": "Coulis"
+    }
+  ],
+  "steps": [
+    "Dispose les meringues au fond du plat. Maison ou achetées, selon le temps que tu as !",
+    "Monte la crème avec un peu de sucre glace puis étale-la sur les meringues.",
+    "Pour le coulis, fais cuire les fruits surgelés avec le sucre pendant 10 min. Mixe, passe au tamis et verse sur la crème fouettée.",
+    "Ajoute les fruits frais, quelques feuilles de menthe pour décorer et régale-toi !"
+  ]
+}

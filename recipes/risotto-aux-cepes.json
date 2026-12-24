@@ -1,0 +1,93 @@
+{
+  "id": "risotto-aux-cepes",
+  "slug": "risotto-aux-cepes",
+  "title": "Risotto aux cèpes",
+  "source": "https://www.instagram.com/sharing_is_cooking_/p/C9u-ZYtocJT/",
+  "published": "2024-07-22",
+  "credits": [
+    "@rodolphe_dyve"
+  ],
+  "categories": [
+    "Dîner",
+    "Déjeuner"
+  ],
+  "tags": [
+    "Riz",
+    "Automne",
+    "Italie",
+    "À deux"
+  ],
+  "image": "images/recipes/risotto-aux-cepes.webp",
+  "alt": "Risotto aux champignons, parmesan et persil",
+  "servings": 2,
+  "timeNote": "Prévoir 20 min de trempage pour les cèpes.",
+  "ingredients": [
+    {
+      "name": "Champignons",
+      "quantity": 150,
+      "unit": "g",
+      "note": "« walnut mushrooms » dans la recette originale"
+    },
+    {
+      "name": "Cèpes séchés",
+      "quantity": 25,
+      "unit": "g"
+    },
+    {
+      "name": "Bouillon de légumes",
+      "quantity": 1,
+      "unit": "cube"
+    },
+    {
+      "name": "Ail",
+      "quantity": 2,
+      "unit": "gousse"
+    },
+    {
+      "name": "Oignon",
+      "quantity": 1,
+      "note": "moyen"
+    },
+    {
+      "name": "Riz à risotto",
+      "quantity": 180,
+      "unit": "g"
+    },
+    {
+      "name": "Vin blanc",
+      "quantity": 90,
+      "unit": "ml"
+    },
+    {
+      "name": "Persil frais"
+    },
+    {
+      "name": "Parmesan",
+      "quantity": 30,
+      "unit": "g"
+    },
+    {
+      "name": "Eau",
+      "quantity": 500,
+      "unit": "ml"
+    },
+    {
+      "name": "Huile d’olive"
+    },
+    {
+      "name": "Sel et poivre"
+    }
+  ],
+  "steps": [
+    "Fais bouillir {9} d’eau.",
+    "Verse l’eau bouillante sur les cèpes séchés et laisse-les tremper 20 min.",
+    "Pendant ce temps, émince l’oignon et les champignons, puis presse l’ail.",
+    "Dans une poêle, fais revenir l’oignon et l’ail dans un peu d’huile d’olive jusqu’à ce qu’ils soient tendres.",
+    "Égoutte les cèpes en gardant l’eau de trempage. Délaye le bouillon de légumes dedans. C’est le bouillon de ton risotto !",
+    "Ajoute les champignons et les cèpes dans la poêle et cuis à feu moyen-vif jusqu’à ce qu’ils soient tendres.",
+    "Ajoute le riz. Après 1 min, verse le vin, baisse le feu et laisse frémir 2 min.",
+    "À feu moyen, ajoute régulièrement du bouillon au riz.",
+    "Quand le riz est cuit, sale, poivre, ajoute du persil et la moitié du parmesan. Mélange et dresse.",
+    "Râpe du parmesan sur le risotto et parsème de persil frais."
+  ]
+}

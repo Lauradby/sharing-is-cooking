@@ -1,0 +1,95 @@
+{
+  "id": "cookies-chocolat",
+  "slug": "cookies-chocolat",
+  "title": "Cookies aux pépites de chocolat",
+  "source": "https://www.instagram.com/sharing_is_cooking_/p/DbtYWW_kf_y/",
+  "published": "2026-08-06",
+  "credits": [
+    "@jeannegal34",
+    "@josephinegal98"
+  ],
+  "categories": [
+    "Dessert",
+    "Goûter",
+    "Végétarien"
+  ],
+  "tags": [
+    "À partager",
+    "Biscuit",
+    "Au four",
+    "Chocolat"
+  ],
+  "image": "images/recipes/cookies-chocolat.webp",
+  "alt": "Cookies dorés aux grosses pépites de chocolat sur un plateau en métal",
+  "servings": 8,
+  "yieldUnit": "cookie",
+  "cookMin": 12,
+  "cookMax": 14,
+  "timeNote": "Au moins 30 min au froid puis 30 min de refroidissement.",
+  "scalingNote": "Garde la même taille de cookie et cuis-les par fournées de quatre.",
+  "ingredients": [
+    {
+      "name": "Beurre doux",
+      "quantity": 125,
+      "unit": "g"
+    },
+    {
+      "name": "Cassonade blonde",
+      "quantity": 100,
+      "unit": "g"
+    },
+    {
+      "name": "Sucre blanc",
+      "quantity": 75,
+      "unit": "g"
+    },
+    {
+      "name": "Œuf",
+      "quantity": 1,
+      "note": "calibre moyen"
+    },
+    {
+      "name": "Vanille",
+      "quantity": 1,
+      "unit": "c. à café",
+      "note": "facultatif"
+    },
+    {
+      "name": "Farine",
+      "quantity": 300,
+      "unit": "g"
+    },
+    {
+      "name": "Levure chimique",
+      "quantity": 1.5,
+      "unit": "c. à café"
+    },
+    {
+      "name": "Bicarbonate de soude",
+      "quantity": 0.5,
+      "unit": "c. à café"
+    },
+    {
+      "name": "Sel de mer",
+      "quantity": 0.5,
+      "unit": "c. à café"
+    },
+    {
+      "name": "Pépites de chocolat",
+      "quantity": 300,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    "Fouette le beurre avec les deux sucres jusqu’à obtenir une crème. J’utilise la feuille de mon robot.",
+    "Ajoute l’œuf et fouette à nouveau. Si tu mets de la vanille, c’est le moment !",
+    "Ajoute la farine, la levure, le bicarbonate et le sel. Mélange jusqu’à ce que la pâte se forme.",
+    "Incorpore les pépites en les répartissant bien.",
+    "Divise la pâte en {yield} boules d’environ 120 g chacune.",
+    "Laisse-les au moins 30 min au congélateur ou environ 1 h au réfrigérateur.",
+    "Pendant ce temps, préchauffe le four à 180 °C en chaleur tournante ou 200 °C en chaleur traditionnelle. S’il chauffe fort, vise plutôt 160 à 170 °C.",
+    "Pose les boules sur une plaque recouverte de papier cuisson. J’en mets quatre par plaque.",
+    "Enfourne pour 12 à 14 min. Je les laisse s’étaler tout seuls, mais si tu préfères les cookies plats, aplatis-les un peu avant cuisson.",
+    "Laisse-les refroidir sur la plaque au moins 30 min. Ils vont continuer à cuire. ENJOY !"
+  ]
+}

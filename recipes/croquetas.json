@@ -1,0 +1,76 @@
+{
+  "id": "croquetas",
+  "slug": "croquetas",
+  "title": "Croquetas au jambon serrano",
+  "source": "https://www.instagram.com/sharing_is_cooking_/p/C9IDqfPoOvx/",
+  "published": "2024-07-07",
+  "credits": [
+    "@ldebiolley",
+    "@beiitaoge"
+  ],
+  "categories": [
+    "Apéro",
+    "Entrée"
+  ],
+  "tags": [
+    "À partager",
+    "Tapas",
+    "Espagne"
+  ],
+  "image": "images/recipes/croquetas.webp",
+  "alt": "Croquetas espagnoles panées au jambon et aux champignons",
+  "servings": null,
+  "timeNote": "Une nuit au réfrigérateur ou 1 à 2 h au congélateur.",
+  "ingredients": [
+    {
+      "name": "Lait",
+      "quantity": 500,
+      "unit": "ml"
+    },
+    {
+      "name": "Farine",
+      "quantity": 110,
+      "unit": "g"
+    },
+    {
+      "name": "Beurre",
+      "quantity": 110,
+      "unit": "g"
+    },
+    {
+      "name": "Champignons"
+    },
+    {
+      "name": "Jambon serrano"
+    },
+    {
+      "name": "Chapelure"
+    },
+    {
+      "name": "Œufs",
+      "quantity": 3
+    },
+    {
+      "name": "Sel et poivre"
+    },
+    {
+      "name": "Muscade"
+    },
+    {
+      "name": "Piment d’Espelette"
+    },
+    {
+      "name": "Huile de friture"
+    }
+  ],
+  "steps": [
+    "Coupe le jambon et les champignons en petits morceaux et fais-les revenir à la poêle.",
+    "Pour la béchamel, fais fondre le beurre. Hors du feu, ajoute la farine, mélange bien, puis remets sur feu doux et incorpore le lait petit à petit.",
+    "Assaisonne avec sel, poivre, muscade et piment d’Espelette.",
+    "Ajoute le jambon et les champignons. Étale dans un grand plat, filme et laisse une nuit au frais ou 1 à 2 h au congélateur. La pâte doit être assez ferme pour former les croquetas.",
+    "Prépare une assiette d’œufs battus et une autre de chapelure.",
+    "Forme les croquetas, passe-les dans les œufs puis dans la chapelure.",
+    "Chauffe l’huile. Quand de petites bulles se forment autour d’une baguette en bois, fais frire les croquetas environ 4 à 5 min.",
+    "Égoutte et sers avec une salade. Bon appétit !"
+  ]
+}

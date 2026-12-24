@@ -1,0 +1,66 @@
+{
+  "id": "soupe-tomates-roties",
+  "slug": "soupe-tomates-roties",
+  "title": "Soupe de tomates rôties",
+  "source": "https://www.instagram.com/sharing_is_cooking_/p/DO1MkOJiOTM/",
+  "published": "2025-09-20",
+  "credits": [
+    "@camillegal_34"
+  ],
+  "categories": [
+    "Entrée",
+    "Dîner",
+    "Végétarien"
+  ],
+  "tags": [
+    "Soupe",
+    "Au four",
+    "Automne"
+  ],
+  "image": "images/recipes/soupe-tomates-roties.webp",
+  "alt": "Soupe orangée avec un filet de crème et quelques feuilles de basilic",
+  "servings": null,
+  "timeNote": "Au moins 30 min au four.",
+  "ingredients": [
+    {
+      "name": "Tomates",
+      "quantity": 4
+    },
+    {
+      "name": "Poivron rouge",
+      "quantity": 1
+    },
+    {
+      "name": "Oignon",
+      "quantity": 1
+    },
+    {
+      "name": "Ail",
+      "quantity": 1,
+      "note": "unité non précisée"
+    },
+    {
+      "name": "Crème fraîche"
+    },
+    {
+      "name": "Huile d’olive"
+    },
+    {
+      "name": "Herbes"
+    },
+    {
+      "name": "Sel et poivre"
+    },
+    {
+      "name": "Bouillon de légumes"
+    }
+  ],
+  "steps": [
+    "Préchauffe le four à 200 °C.",
+    "Coupe tous les légumes en gros morceaux.",
+    "Assaisonne avec l’huile d’olive, les herbes, le sel et le poivre.",
+    "Enfourne au moins 30 min, jusqu’à ce que les légumes soient bien rôtis.",
+    "Passe le tout au blender avec un peu de crème fraîche.",
+    "Un grilled cheese va à merveille avec cette soupe. Bon appétit !"
+  ]
+}

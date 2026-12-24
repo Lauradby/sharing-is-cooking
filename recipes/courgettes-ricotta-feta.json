@@ -1,0 +1,62 @@
+{
+  "id": "courgettes-ricotta-feta",
+  "slug": "courgettes-ricotta-feta",
+  "title": "Courgettes, ricotta & feta",
+  "source": "https://www.instagram.com/sharing_is_cooking_/p/DY-ZeoJxTUo/",
+  "published": "2026-05-30",
+  "credits": [
+    "@camillegal_34"
+  ],
+  "categories": [
+    "Entrée",
+    "Déjeuner",
+    "Végétarien"
+  ],
+  "tags": [
+    "Printemps",
+    "À partager",
+    "Légumes"
+  ],
+  "image": "images/recipes/courgettes-ricotta-feta.webp",
+  "alt": "Courgettes dorées, pignons et menthe sur une crème de feta et ricotta",
+  "servings": null,
+  "cookMin": 15,
+  "inspiration": "@boiremangerbeaucoup",
+  "description": "L’assiette de printemps aux courgettes.",
+  "ingredients": [
+    {
+      "name": "Courgettes",
+      "quantity": 2
+    },
+    {
+      "name": "Ricotta",
+      "quantity": 100,
+      "unit": "g"
+    },
+    {
+      "name": "Feta",
+      "quantity": 75,
+      "unit": "g"
+    },
+    {
+      "name": "Pignons de pin"
+    },
+    {
+      "name": "Menthe"
+    },
+    {
+      "name": "Zeste de citron"
+    },
+    {
+      "name": "Sel et poivre"
+    },
+    {
+      "name": "Huile d’olive"
+    }
+  ],
+  "steps": [
+    "Coupe les courgettes en gros morceaux et fais-les cuire 15 min à l’huile d’olive.",
+    "Fouette la feta avec la ricotta. Ajoute un peu de zeste de citron, de l’huile d’olive et du poivre.",
+    "Dresse le tout dans une assiette. Termine avec les pignons, le zeste de citron et la menthe. Bon appétit !"
+  ]
+}

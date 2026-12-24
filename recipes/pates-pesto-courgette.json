@@ -1,0 +1,76 @@
+{
+  "id": "pates-pesto-courgette",
+  "slug": "pates-pesto-courgette",
+  "title": "Pâtes au pesto de courgette",
+  "source": "https://www.instagram.com/sharing_is_cooking_/p/C82U9rpIq2T/",
+  "published": "2024-06-30",
+  "credits": [
+    "@ldebiolley"
+  ],
+  "categories": [
+    "Dîner",
+    "Déjeuner"
+  ],
+  "tags": [
+    "Pâtes",
+    "Été",
+    "À partager",
+    "Italie"
+  ],
+  "image": "images/recipes/pates-pesto-courgette.webp",
+  "alt": "Pâtes fraîches au pesto, tomates cerises et mozzarella",
+  "servings": null,
+  "locked": true,
+  "scalingNote": "Les quantités d’ail et de parmesan sont données pour la recette entière.",
+  "timeNote": "Environ 15 min pour les tomates.",
+  "ingredients": [
+    {
+      "name": "Pâtes fraîches"
+    },
+    {
+      "name": "Courgettes",
+      "quantity": 2
+    },
+    {
+      "name": "Ail",
+      "note": "1 à 2 gousses"
+    },
+    {
+      "name": "Citron",
+      "quantity": 0.5
+    },
+    {
+      "name": "Pignons, amandes ou noix de cajou",
+      "quantity": 1,
+      "unit": "poignée"
+    },
+    {
+      "name": "Parmesan",
+      "note": "deux gros morceaux et un peu pour servir"
+    },
+    {
+      "name": "Basilic",
+      "quantity": 1,
+      "unit": "bouquet"
+    },
+    {
+      "name": "Mozzarella ou mozzarella di bufala"
+    },
+    {
+      "name": "Tomates cerises",
+      "note": "beaucoup !"
+    },
+    {
+      "name": "Sel et poivre"
+    },
+    {
+      "name": "Huile d’olive"
+    }
+  ],
+  "steps": [
+    "Pour le pesto, mixe les courgettes avec le jus du citron, les fruits à coque, l’ail, le basilic et les deux gros morceaux de parmesan. Assaisonne à ton goût.",
+    "Coupe les tomates cerises en deux et fais-les revenir à l’huile d’olive environ 15 min.",
+    "Coupe la mozzarella en petits morceaux, sale, poivre et arrose d’huile d’olive.",
+    "Fais cuire les pâtes, assemble le tout et termine par un peu de parmesan fraîchement râpé. Viva la pasta !"
+  ]
+}

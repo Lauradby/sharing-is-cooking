@@ -1,0 +1,88 @@
+{
+  "id": "ceviche-leche-de-tigre",
+  "slug": "ceviche-leche-de-tigre",
+  "title": "Ceviche au leche de tigre",
+  "source": "https://www.instagram.com/sharing_is_cooking_/p/C-qMJZCI2Eg/",
+  "published": "2024-08-14",
+  "credits": [
+    "@camillegal_34"
+  ],
+  "categories": [
+    "Entrée",
+    "Déjeuner"
+  ],
+  "tags": [
+    "Été",
+    "Poisson",
+    "Sans cuisson",
+    "Pérou"
+  ],
+  "image": "images/recipes/ceviche-leche-de-tigre.webp",
+  "alt": "Ceviche de poisson, mangue et avocat",
+  "servings": null,
+  "cookMin": 0,
+  "timeNote": "Au moins 30 min au réfrigérateur.",
+  "ingredients": [
+    {
+      "name": "Cabillaud, bar ou daurade",
+      "aliases": [
+        "dorade",
+        "poisson"
+      ]
+    },
+    {
+      "name": "Lait de coco",
+      "quantity": 200,
+      "unit": "ml"
+    },
+    {
+      "name": "Citrons verts",
+      "quantity": 2,
+      "note": "pour le jus"
+    },
+    {
+      "name": "Gingembre",
+      "quantity": 1,
+      "unit": "morceau"
+    },
+    {
+      "name": "Citronnelle",
+      "quantity": 1,
+      "unit": "tige"
+    },
+    {
+      "name": "Ail",
+      "quantity": 1,
+      "unit": "gousse"
+    },
+    {
+      "name": "Coriandre",
+      "note": "à ton goût"
+    },
+    {
+      "name": "Oignon rouge",
+      "quantity": 1
+    },
+    {
+      "name": "Sel et poivre"
+    },
+    {
+      "name": "Huile d’olive"
+    },
+    {
+      "name": "Piment",
+      "note": "facultatif"
+    },
+    {
+      "name": "Avocat et mangue",
+      "note": "pour la garniture"
+    }
+  ],
+  "steps": [
+    "Coupe le poisson en petits dés et laisse-le mariner avec du sel, du poivre et un filet d’huile d’olive.",
+    "Mixe les ingrédients du leche de tigre jusqu’à obtenir une texture lisse, puis filtre.",
+    "Réserve le leche de tigre au réfrigérateur au moins 30 min. Tu peux y ajouter le poisson pour le faire mariner ou l’ajouter au moment de servir.",
+    "Coupe l’avocat et la mangue en petits dés et émince très finement l’oignon rouge.",
+    "Sers le ceviche avec sa garniture. Bon appétit !"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "tartiflette",
+  "slug": "tartiflette",
+  "title": "Tartiflette",
+  "source": "https://www.instagram.com/sharing_is_cooking_/p/DV4H9NRDdx5/",
+  "published": "2026-03-14",
+  "credits": [
+    "@ldebiolley"
+  ],
+  "categories": [
+    "Dîner",
+    "Déjeuner"
+  ],
+  "tags": [
+    "Hiver",
+    "À partager",
+    "Au four",
+    "Gratin",
+    "Fromage"
+  ],
+  "image": "images/recipes/tartiflette.webp",
+  "alt": "Reblochon fondu et doré sur le plat de tartiflette",
+  "servings": 4,
+  "timeNote": "Environ 10 min à la poêle avec les légumes, 20 à 25 min au four puis 2 à 5 min sous le gril.",
+  "ingredients": [
+    {
+      "name": "Pommes de terre",
+      "quantity": 1,
+      "unit": "kg",
+      "aliases": [
+        "patate",
+        "patates"
+      ]
+    },
+    {
+      "name": "Reblochon",
+      "quantity": 1
+    },
+    {
+      "name": "Vin blanc",
+      "quantity": 0.5,
+      "unit": "verre"
+    },
+    {
+      "name": "Lardons",
+      "quantity": 200,
+      "unit": "g"
+    },
+    {
+      "name": "Oignons",
+      "quantity": 2
+    },
+    {
+      "name": "Crème liquide",
+      "note": "facultatif"
+    },
+    {
+      "name": "Sel et poivre"
+    },
+    {
+      "name": "Noix de muscade"
+    }
+  ],
+  "steps": [
+    "Fais revenir les lardons à feu moyen dans une poêle.",
+    "Pendant ce temps, émince les oignons. Épluche les pommes de terre et coupe-les en morceaux de 3 à 4 cm.",
+    "Ajoute oignons et pommes de terre aux lardons. Remue sans arrêt pendant environ 10 min à feu moyen, le temps de caraméliser les oignons et de démarrer la cuisson des pommes de terre.",
+    "Verse dans un plat à gratin. Ajoute sel, poivre, muscade, crème si tu veux et vin blanc. Coupe le reblochon en deux dans la largeur puis dans la longueur. Pose-le sur le plat, croûte vers le haut.",
+    "Enfourne 20 à 25 min à 180 °C, puis passe sous le gril 2 à 5 min pour une croûte bien dorée et croustillante.",
+    "Sers bien chaud avec une salade. Régale-toi !"
+  ]
+}

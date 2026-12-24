@@ -1,0 +1,58 @@
+{
+  "id": "salade-fraises-fenouil-feta",
+  "slug": "salade-fraises-fenouil-feta",
+  "title": "Salade de fraises, fenouil & feta",
+  "source": "https://www.instagram.com/sharing_is_cooking_/p/DcWCB9cNX12/",
+  "published": "2026-08-22",
+  "credits": [
+    "@camillegal_34"
+  ],
+  "categories": [
+    "Entrée",
+    "Déjeuner",
+    "Végétarien"
+  ],
+  "tags": [
+    "Été",
+    "Salade",
+    "À partager",
+    "Sans cuisson"
+  ],
+  "image": "images/recipes/salade-fraises-fenouil-feta.webp",
+  "alt": "Fraises, rondelles de concombre et feta émiettée dans une assiette bleue",
+  "servings": null,
+  "description": "Une salade pleine de couleurs et de fraîcheur.",
+  "cookMin": 0,
+  "ingredients": [
+    {
+      "name": "Fraises"
+    },
+    {
+      "name": "Concombre"
+    },
+    {
+      "name": "Fenouil"
+    },
+    {
+      "name": "Feta"
+    },
+    {
+      "name": "Menthe"
+    },
+    {
+      "name": "Huile d’olive"
+    },
+    {
+      "name": "Vinaigre de framboise"
+    },
+    {
+      "name": "Sel et poivre"
+    }
+  ],
+  "steps": [
+    "À la mandoline, coupe le concombre et le fenouil en tranches très fines.",
+    "Coupe les fraises et cisèle la menthe.",
+    "Dispose le tout sur une assiette, émiette la feta par-dessus et parsème de menthe.",
+    "Assaisonne avec l’huile d’olive, le vinaigre de framboise, du sel et du poivre. Régale-toi !"
+  ]
+}

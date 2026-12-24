@@ -1,0 +1,122 @@
+{
+  "id": "aburasoba",
+  "slug": "aburasoba",
+  "title": "Aburasoba au porc",
+  "source": "https://www.instagram.com/sharing_is_cooking_/p/DSA0iUljX8P/",
+  "published": "2025-12-08",
+  "credits": [
+    "@cambourlart"
+  ],
+  "categories": [
+    "Dîner",
+    "Déjeuner"
+  ],
+  "tags": [
+    "Nouilles",
+    "Udon",
+    "Japon"
+  ],
+  "image": "images/recipes/aburasoba.webp",
+  "alt": "Bol de nouilles udon, porc haché, jaune d’œuf et oignons nouveaux",
+  "servings": null,
+  "locked": true,
+  "scalingNote": "Seule la sauce des nouilles est donnée pour une personne. Les autres quantités restent celles de la publication.",
+  "ingredients": [
+    {
+      "name": "Nouilles udon"
+    },
+    {
+      "name": "Porc haché"
+    },
+    {
+      "name": "Jaune d’œuf"
+    },
+    {
+      "name": "Oignons nouveaux"
+    },
+    {
+      "name": "Feuilles de nori"
+    },
+    {
+      "name": "Parmesan"
+    },
+    {
+      "name": "Épices"
+    },
+    {
+      "name": "Sauce soja",
+      "quantity": 1,
+      "unit": "c. à soupe",
+      "group": "Sauce du porc"
+    },
+    {
+      "name": "Saké",
+      "quantity": 1,
+      "unit": "c. à soupe",
+      "group": "Sauce du porc"
+    },
+    {
+      "name": "Mirin",
+      "quantity": 1,
+      "unit": "c. à soupe",
+      "group": "Sauce du porc"
+    },
+    {
+      "name": "Vinaigre de riz",
+      "quantity": 1,
+      "unit": "c. à café",
+      "group": "Sauce du porc"
+    },
+    {
+      "name": "Sucre",
+      "quantity": 1,
+      "unit": "c. à café",
+      "group": "Sauce du porc"
+    },
+    {
+      "name": "Gingembre",
+      "quantity": 10,
+      "unit": "g",
+      "group": "Sauce du porc"
+    },
+    {
+      "name": "Sauce soja",
+      "quantity": 1,
+      "unit": "c. à soupe",
+      "group": "Sauce des nouilles pour une portion"
+    },
+    {
+      "name": "Sauce d’huître",
+      "quantity": 1,
+      "unit": "c. à soupe",
+      "group": "Sauce des nouilles pour une portion"
+    },
+    {
+      "name": "Huile de sésame",
+      "quantity": 1,
+      "unit": "c. à soupe",
+      "group": "Sauce des nouilles pour une portion"
+    },
+    {
+      "name": "Vinaigre de riz",
+      "quantity": 1,
+      "unit": "c. à soupe",
+      "group": "Sauce des nouilles pour une portion"
+    },
+    {
+      "name": "Ail",
+      "quantity": 1,
+      "unit": "gousse",
+      "group": "Sauce des nouilles pour une portion"
+    }
+  ],
+  "steps": [
+    "Prépare les deux sauces en mélangeant séparément les ingrédients de chacune.",
+    "Fais cuire le porc à la poêle puis ajoute sa sauce.",
+    "Fais cuire tes nouilles préférées.",
+    "Verse la sauce des nouilles au fond du bol.",
+    "Ajoute les nouilles puis toutes les garnitures.",
+    "Prends une photo pour Instagram !",
+    "Mélange le tout et régale-toi."
+  ]
+}

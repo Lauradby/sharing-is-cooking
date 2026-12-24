@@ -1,0 +1,603 @@
+@media (max-width: 1100px) {
+  .wrap,
+  .bar {
+    width: 92%;
+  }
+  .wordmark {
+    font-size: 1.28rem;
+    gap: 7px;
+  }
+  .wordmark img {
+    width: 37px;
+    height: 37px;
+  }
+  nav,
+  .personal {
+    font-size: 0.92rem;
+  }
+  .tabletop {
+    height: 510px;
+  }
+  .snapshot {
+    width: 19.2%;
+  }
+  .snapshot.right {
+    left: 82%;
+  }
+  .snapshot.left {
+    left: 18%;
+  }
+  .sketches .rays {
+    left: 27%;
+  }
+  .sketches .shine {
+    left: 68%;
+    top: 66%;
+  }
+  .filters .search {
+    flex-basis: 100%;
+  }
+  .intro,
+  .method {
+    gap: 4%;
+  }
+  .hero-photo {
+    aspect-ratio: 1;
+  }
+  .game-grid {
+    grid-template-columns: 1.25fr 1fr;
+  }
+  .grid {
+    gap: 32px 18px;
+  }
+}
+@media (max-width: 920px) {
+  .bar {
+    min-height: 70px;
+    gap: 12px;
+  }
+  .wordmark {
+    font-size: 1.42rem;
+  }
+  .mobile {
+    display: flex;
+    order: 3;
+  }
+  nav {
+    display: none;
+    position: absolute;
+    inset: 100% 0 auto;
+    background: var(--paper);
+    box-shadow: 0 12px 15px #27170814;
+    padding: 12px 4% 24px;
+    border-top: 1px solid var(--line);
+    font-size: 1.08rem;
+  }
+  nav.show {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .personal {
+    margin-left: auto;
+  }
+  .tabletop {
+    height: 488px;
+  }
+  .book {
+    width: 253px;
+  }
+  .motto {
+    font-size: 0.65rem;
+  }
+  .sketches .herb {
+    top: 68%;
+  }
+  .sketches .tomato {
+    top: 15%;
+  }
+  .sketches .heart {
+    top: 15%;
+  }
+  .snapshot {
+    width: 21%;
+  }
+  .snapshot.left {
+    left: 16.5%;
+  }
+  .snapshot.right {
+    left: 83.5%;
+  }
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .latest .grid .card:nth-child(3) {
+    display: none;
+  }
+  .game-grid {
+    grid-template-columns: 1fr;
+    gap: 34px;
+    max-width: 620px;
+  }
+  .mystery {
+    max-width: 260px;
+  }
+  .intro {
+    grid-template-columns: 42% 1fr;
+  }
+  .hero-photo {
+    aspect-ratio: 0.86;
+  }
+  .method {
+    grid-template-columns: 40% 1fr;
+  }
+  .method ol li {
+    font-size: 1.02rem;
+    gap: 12px;
+  }
+  .method .primary {
+    font-size: 0.95rem;
+    min-height: 46px;
+    padding: 10px 15px;
+  }
+  footer .wrap {
+    gap: 15px 25px;
+  }
+  footer .wordmark {
+    width: 100%;
+  }
+}
+@media (max-width: 720px) {
+  .bar {
+    gap: 4px;
+    width: 94%;
+    min-height: 65px;
+  }
+  .wrap:not(.bar) {
+    width: 90%;
+  }
+  .wordmark {
+    font-size: 1.2rem;
+    gap: 5px;
+  }
+  .wordmark img {
+    width: 33px;
+    height: 33px;
+  }
+  .personal a {
+    width: 40px;
+    justify-content: center;
+  }
+  .personal span {
+    display: none;
+  }
+  .paper {
+    background-size: 23px 23px;
+  }
+  .tabletop {
+    height: 470px;
+  }
+  .book {
+    width: 229px;
+    margin-bottom: 34px;
+  }
+  .invitation {
+    font-size: 1.42rem;
+  }
+  .invitation svg {
+    width: 34px;
+  }
+  .motto {
+    font-size: 0.61rem;
+  }
+  .snapshot {
+    width: 23%;
+    padding: 1.4% 1.4% 1%;
+  }
+  .snapshot.left {
+    left: 12%;
+    top: 56%;
+  }
+  .snapshot.right {
+    left: 88%;
+    top: 34%;
+  }
+  .snapshot span {
+    font-size: 1.07rem;
+  }
+  .sketches .rays {
+    top: 19%;
+    left: 17%;
+    width: 7%;
+  }
+  .sketches .whisk {
+    top: 61%;
+    width: 12%;
+  }
+  .sketches .heart {
+    left: 86%;
+    top: 6%;
+    width: 7%;
+  }
+  .sketches .tomato {
+    width: 10%;
+    left: 5%;
+    top: 12%;
+  }
+  .sketches .herb {
+    width: 10%;
+    left: 11%;
+    top: 80%;
+  }
+  .sketches .shine {
+    left: 78%;
+    width: 8%;
+  }
+  .latest {
+    padding: 32px 0 52px;
+  }
+  .section-title {
+    margin-bottom: 20px;
+    gap: 12px;
+  }
+  .latest h2 {
+    font-size: 1.8rem;
+  }
+  .latest .textlink {
+    font-size: 0.88rem;
+  }
+  .sub,
+  .game {
+    padding: 38px 0 56px;
+  }
+  .filters {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 24px;
+  }
+  .filters .search {
+    grid-column: 1/-1;
+  }
+  select,
+  .veg,
+  .filters select {
+    font-size: 0.9rem;
+    padding-left: 13px;
+    width: 100%;
+  }
+  .veg {
+    padding: 0 8px;
+    gap: 5px;
+  }
+  .intro,
+  .method {
+    display: block;
+  }
+  .intro h1 {
+    font-size: 2.55rem;
+  }
+  .hero-photo {
+    aspect-ratio: 1.32;
+    margin-bottom: 26px;
+  }
+  .method {
+    margin-top: 22px;
+  }
+  .ingredients {
+    margin-bottom: 32px;
+  }
+  .ingredients .counter {
+    width: min(270px, 100%);
+  }
+  .recipe {
+    padding: 8px 0 56px;
+  }
+  .recipe .back {
+    margin-bottom: 6px;
+  }
+  .recipe .action {
+    font-size: 0.86rem;
+    padding: 10px 12px;
+    gap: 6px;
+  }
+  .recipe .actions {
+    gap: 6px;
+  }
+  .method .section-title {
+    margin-bottom: 4px;
+  }
+  .method .section-title h2 {
+    font-size: 1.65rem;
+  }
+  .method .primary {
+    font-size: 0.86rem;
+    gap: 6px;
+  }
+  .fridge .primary {
+    min-height: 48px;
+  }
+  .controls label,
+  .controls > div,
+  .controls select,
+  .filters label {
+    min-width: 0;
+  }
+  .controls {
+    gap: 16px 10px;
+    font-size: 0.92rem;
+  }
+  .controls select {
+    padding-left: 11px;
+  }
+  .counter {
+    min-width: 0;
+  }
+  .counter button {
+    width: 42px;
+  }
+  .game .counter {
+    font-size: 0.87rem;
+  }
+  .game .counter button {
+    width: 38px;
+  }
+  .game .actions .primary {
+    font-size: 0.98rem;
+  }
+  .credits,
+  .card,
+  .recipe,
+  .chips button,
+  .empty {
+    overflow-wrap: anywhere;
+  }
+}
+@media (max-width: 520px) {
+  .wordmark {
+    font-size: clamp(1rem, 5vw, 1.3rem);
+  }
+  .personal svg {
+    width: 21px;
+  }
+  @keyframes moveBook {
+    from {
+      transform: rotate(-5deg);
+    }
+    80%,
+    100% {
+      transform: translate(40%, 9%) rotate(0) scale(0.8);
+    }
+  }
+  .tabletop {
+    height: clamp(435px, 116vw, 506px);
+  }
+  .book {
+    width: clamp(198px, 56vw, 248px);
+  }
+  .snapshot {
+    width: 31%;
+    pointer-events: none;
+    visibility: hidden;
+  }
+  .sketches .tomato {
+    width: 14%;
+    top: 24%;
+    left: 2%;
+  }
+  .sketches .rays {
+    top: 11%;
+    left: 10%;
+    width: 7.5%;
+  }
+  .sketches .heart {
+    top: 12%;
+    left: 83%;
+    width: 11%;
+  }
+  .sketches .herb {
+    width: 13%;
+    top: 62%;
+    left: 4%;
+    transform: rotate(-12deg);
+  }
+  .sketches .whisk {
+    width: 15%;
+    top: 50%;
+    left: 83%;
+    transform: rotate(-12deg);
+  }
+  .sketches .shine {
+    top: 42%;
+    left: 5%;
+    width: 10%;
+  }
+  .latest {
+    position: relative;
+    padding-bottom: 88px;
+  }
+  .latest .textlink {
+    position: absolute;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.97rem;
+  }
+  .latest .grid .card:nth-child(3) {
+    display: block;
+  }
+  .latest h2 {
+    font-size: clamp(1.7rem, 7.8vw, 2.1rem);
+  }
+  .grid {
+    grid-template-columns: 1fr;
+    row-gap: 32px;
+  }
+  .card .photo {
+    aspect-ratio: 1.27;
+  }
+  .meta {
+    margin: 13px 0 6px;
+  }
+  .card h3 {
+    font-size: 1.55rem;
+  }
+  .sub h1,
+  .game h1 {
+    font-size: clamp(2rem, 9.5vw, 2.8rem);
+    margin-bottom: 20px;
+  }
+  .game h1 {
+    font-size: clamp(2rem, 9vw, 2.6rem);
+  }
+  .search {
+    min-width: 0;
+    padding: 0 12px;
+  }
+  .fridge .search {
+    flex-basis: 100%;
+  }
+  .filters select {
+    padding-right: 25px;
+    background-position: right 8px center;
+  }
+  .method .section-title {
+    gap: 10px;
+  }
+  footer .wrap {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    font-size: 0.85rem;
+  }
+  footer .wordmark,
+  footer a:last-child {
+    grid-column: 1/-1;
+  }
+  .dialog-foot {
+    gap: 8px;
+  }
+}
+@media (max-width: 365px) {
+  .personal a {
+    width: 34px;
+  }
+  .wordmark img {
+    width: 28px;
+    height: 28px;
+  }
+  .sketches .rays {
+    display: none;
+  }
+  .sketches .whisk {
+    left: 86%;
+    width: 12%;
+  }
+  .sketches .tomato {
+    width: 11%;
+  }
+  .sketches .heart {
+    left: 85%;
+  }
+  .controls {
+    grid-template-columns: 1fr;
+  }
+  .recipe .action {
+    padding: 10px 9px;
+  }
+  .recipe .action svg {
+    width: 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+@media print {
+  :root {
+    font-size: 11pt;
+    background: white;
+    color: black;
+  }
+  header,
+  footer,
+  .skip,
+  .actions,
+  .back,
+  .primary,
+  .action,
+  button,
+  .origin svg,
+  .toast,
+  dialog,
+  .counter button,
+  .ingredients input {
+    display: none !important;
+  }
+  .recipe,
+  .wrap {
+    width: 100%;
+    padding: 0;
+  }
+  .intro,
+  .method {
+    display: block;
+    margin: 0;
+  }
+  .hero-photo {
+    width: 30%;
+    float: right;
+    margin: 0 0 15px 20px;
+  }
+  .intro h1 {
+    font-size: 23pt;
+  }
+  .method {
+    clear: both;
+  }
+  .method h2 {
+    font-size: 17pt;
+    margin: 14px 0 6px;
+  }
+  .method li,
+  .ingredients label {
+    break-inside: avoid;
+  }
+  .ingredients {
+    padding: 0;
+    background: white;
+  }
+  .ingredients label,
+  .method ol li {
+    padding: 4px 0;
+    font-size: 11pt;
+    line-height: 1.35;
+  }
+  .ingredients li span {
+    color: black !important;
+    text-decoration: none !important;
+  }
+  .method ol li:before {
+    width: 17px;
+    height: 17px;
+    font-size: 11pt;
+  }
+  .counter,
+  .origin {
+    border: 0;
+    min-height: 0;
+    margin: 6px 0;
+  }
+  .origin:after {
+    content: attr(href);
+    font-weight: 400;
+  }
+  .method .section-title {
+    margin-top: 14px;
+  }
+}
